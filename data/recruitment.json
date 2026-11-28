@@ -281,10 +281,34 @@
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "22",
-      "EU": "8",
-      "MO": "8",
-      "LT": "88"
+      "AS": "23",
+      "EU": "9",
+      "MO": "10",
+      "LT": "90"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "2eme Voltigeurs \"Arcole\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "Your_internetboy",
+    "discordId": "<@1357706941266395178>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Silver",
+    "stats": {
+      "AS": "23",
+      "EU": "9",
+      "MO": "10",
+      "LT": "90"
     }
   },
   {
@@ -428,7 +452,7 @@
       "AS": "31",
       "EU": "17",
       "MO": "2",
-      "LT": "55"
+      "LT": "56"
     }
   },
   {
@@ -497,34 +521,10 @@
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "26",
+      "AS": "27",
       "EU": "15",
-      "MO": "18",
-      "LT": "44"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Voltigeurs \"Austerlitz\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "Abu3e_0",
-    "discordId": "<@1034438797993181265>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "TRUE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Bronze",
-    "stats": {
-      "AS": "2",
-      "EU": "0",
-      "MO": "0",
-      "LT": "41"
+      "MO": "19",
+      "LT": "46"
     }
   },
   {
@@ -548,6 +548,30 @@
       "AS": "18",
       "EU": "11",
       "MO": "11",
+      "LT": "42"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "1er Voltigeurs \"Austerlitz\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "Abu3e_0",
+    "discordId": "<@1034438797993181265>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "TRUE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Bronze",
+    "stats": {
+      "AS": "2",
+      "EU": "0",
+      "MO": "0",
       "LT": "41"
     }
   },
@@ -913,6 +937,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "1er Voltigeurs \"Austerlitz\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "IvanPetroteva112",
+    "discordId": "<@1534194268342583447>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "10",
+      "EU": "1",
+      "MO": "8",
+      "LT": "11"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "2eme Fusiliers \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
@@ -1053,30 +1101,6 @@
       "EU": "4",
       "MO": "9",
       "LT": "9"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Voltigeurs \"Austerlitz\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "IvanPetroteva112",
-    "discordId": "<@1534194268342583447>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "7",
-      "EU": "1",
-      "MO": "5",
-      "LT": "8"
     }
   },
   {
@@ -3044,6 +3068,30 @@
       "AS": "0",
       "EU": "0",
       "MO": "0",
+      "LT": "1"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "",
+    "name": "aintreadallat",
+    "discordId": "#N/A",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "0",
+      "MO": "1",
       "LT": "1"
     }
   }
