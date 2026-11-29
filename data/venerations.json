@@ -248,14 +248,6 @@
     "date": "7/3/2026"
   },
   {
-    "username": "XXXXX_107",
-    "profileLink": "https://www.roblox.com/users/1763775258/profile",
-    "type": "veneration",
-    "label": "Rank 8",
-    "status": "Expired",
-    "date": "9/1/2024"
-  },
-  {
     "username": "Idiswasdidis",
     "profileLink": "https://www.roblox.com/users/2521182668/profile",
     "type": "veneration",
@@ -2144,14 +2136,6 @@
     "date": "12/17/2025"
   },
   {
-    "username": "GunthertheAwsome1",
-    "profileLink": "https://www.roblox.com/users/11267794870/profile",
-    "type": "veneration",
-    "label": "Rank 6",
-    "status": "Active",
-    "date": "10/3/2026"
-  },
-  {
     "username": "Olivertoefuingi",
     "profileLink": "https://www.roblox.com/users/8766958148/profile",
     "type": "veneration",
@@ -2683,9 +2667,9 @@
     "username": "Julioplaysgames_YT",
     "profileLink": "https://www.roblox.com/users/2003790787/profile",
     "type": "veneration",
-    "label": "Rank 1",
-    "status": "Expired",
-    "date": "3/21/2026"
+    "label": "Rank 4",
+    "status": "Active",
+    "date": "11/29/2026"
   },
   {
     "username": "senbenibilemedinf",
@@ -2996,7 +2980,7 @@
     "profileLink": "https://www.roblox.com/users/1596247363/profile",
     "type": "veneration",
     "label": "Rank 1",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/1/2026"
   },
   {
@@ -3036,7 +3020,7 @@
     "profileLink": "https://www.roblox.com/users/4238651264/profile",
     "type": "veneration",
     "label": "Rank 1",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/1/2026"
   },
   {
@@ -3424,14 +3408,6 @@
     "date": "9/5/2026"
   },
   {
-    "username": "Jonafs_1212",
-    "profileLink": "https://www.roblox.com/users/2444007169/profile",
-    "type": "veneration",
-    "label": "Rank 1",
-    "status": "Active",
-    "date": "9/6/2026"
-  },
-  {
     "username": "MiKKeEEER",
     "profileLink": "https://www.roblox.com/users/5845452254/profile",
     "type": "veneration",
@@ -3758,5 +3734,13 @@
     "label": "Rank 1",
     "status": "Active",
     "date": "11/28/2026"
+  },
+  {
+    "username": "blaine0330",
+    "profileLink": "https://www.roblox.com/users/2499713107/profile",
+    "type": "veneration",
+    "label": "Rank 1",
+    "status": "Active",
+    "date": "11/29/2026"
   }
 ]
