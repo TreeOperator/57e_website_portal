@@ -155,7 +155,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -163,7 +163,7 @@
     "stats": {
       "AS": "13",
       "EU": "3",
-      "MO": "3",
+      "MO": "0",
       "LT": "193"
     }
   },
@@ -203,16 +203,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
       "AS": "67",
-      "EU": "48",
-      "MO": "13",
-      "LT": "150"
+      "EU": "49",
+      "MO": "1",
+      "LT": "151"
     }
   },
   {
@@ -227,7 +227,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -235,7 +235,7 @@
     "stats": {
       "AS": "10",
       "EU": "2",
-      "MO": "3",
+      "MO": "0",
       "LT": "106"
     }
   },
@@ -275,7 +275,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -283,7 +283,7 @@
     "stats": {
       "AS": "23",
       "EU": "9",
-      "MO": "10",
+      "MO": "0",
       "LT": "90"
     }
   },
@@ -299,7 +299,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -307,7 +307,7 @@
     "stats": {
       "AS": "23",
       "EU": "9",
-      "MO": "10",
+      "MO": "0",
       "LT": "90"
     }
   },
@@ -443,7 +443,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -451,7 +451,7 @@
     "stats": {
       "AS": "31",
       "EU": "17",
-      "MO": "2",
+      "MO": "0",
       "LT": "56"
     }
   },
@@ -475,7 +475,7 @@
     "stats": {
       "AS": "25",
       "EU": "22",
-      "MO": "1",
+      "MO": "0",
       "LT": "51"
     }
   },
@@ -515,7 +515,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -523,7 +523,7 @@
     "stats": {
       "AS": "27",
       "EU": "15",
-      "MO": "19",
+      "MO": "0",
       "LT": "46"
     }
   },
@@ -539,16 +539,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "18",
+      "AS": "19",
       "EU": "11",
-      "MO": "11",
-      "LT": "42"
+      "MO": "0",
+      "LT": "45"
     }
   },
   {
@@ -611,7 +611,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -619,7 +619,7 @@
     "stats": {
       "AS": "9",
       "EU": "4",
-      "MO": "5",
+      "MO": "0",
       "LT": "26"
     }
   },
@@ -643,7 +643,7 @@
     "stats": {
       "AS": "15",
       "EU": "8",
-      "MO": "1",
+      "MO": "0",
       "LT": "24"
     }
   },
@@ -697,17 +697,17 @@
   },
   {
     "battalion": "recruitment",
-    "company": "",
+    "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "",
+    "rank": "Caporal",
     "name": "GhostKillerAtSide",
     "discordId": "<@1520770493320400948>",
     "kills": "",
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -715,7 +715,7 @@
     "stats": {
       "AS": "11",
       "EU": "2",
-      "MO": "13",
+      "MO": "0",
       "LT": "17"
     }
   },
@@ -755,7 +755,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -763,7 +763,7 @@
     "stats": {
       "AS": "12",
       "EU": "3",
-      "MO": "14",
+      "MO": "0",
       "LT": "15"
     }
   },
@@ -947,7 +947,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -955,7 +955,7 @@
     "stats": {
       "AS": "10",
       "EU": "1",
-      "MO": "8",
+      "MO": "0",
       "LT": "11"
     }
   },
@@ -971,7 +971,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -979,7 +979,7 @@
     "stats": {
       "AS": "10",
       "EU": "0",
-      "MO": "2",
+      "MO": "0",
       "LT": "10"
     }
   },
@@ -995,7 +995,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -1003,7 +1003,7 @@
     "stats": {
       "AS": "3",
       "EU": "0",
-      "MO": "2",
+      "MO": "0",
       "LT": "10"
     }
   },
@@ -1091,7 +1091,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -1099,8 +1099,32 @@
     "stats": {
       "AS": "5",
       "EU": "4",
-      "MO": "9",
+      "MO": "0",
       "LT": "9"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "1er Fusiliers \"Les Terribles\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "fireBastiii",
+    "discordId": "<@989110834426945567>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "4",
+      "EU": "2",
+      "MO": "0",
+      "LT": "8"
     }
   },
   {
@@ -1171,7 +1195,7 @@
     "stats": {
       "AS": "5",
       "EU": "1",
-      "MO": "1",
+      "MO": "0",
       "LT": "7"
     }
   },
@@ -1228,31 +1252,7 @@
     "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "fireBastiii",
-    "discordId": "<@989110834426945567>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "3",
-      "EU": "2",
-      "MO": "4",
-      "LT": "7"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal",
+    "rank": "Caporal de Premier",
     "name": "Alep_906",
     "discordId": "<@1379876922917650564>",
     "kills": "",
@@ -1307,7 +1307,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -1315,7 +1315,7 @@
     "stats": {
       "AS": "1",
       "EU": "5",
-      "MO": "6",
+      "MO": "0",
       "LT": "6"
     }
   },
@@ -1499,7 +1499,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -1507,7 +1507,7 @@
     "stats": {
       "AS": "1",
       "EU": "3",
-      "MO": "4",
+      "MO": "0",
       "LT": "4"
     }
   },
@@ -1627,7 +1627,7 @@
     "stats": {
       "AS": "2",
       "EU": "1",
-      "MO": "1",
+      "MO": "0",
       "LT": "3"
     }
   },
@@ -1715,7 +1715,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -1723,7 +1723,7 @@
     "stats": {
       "AS": "2",
       "EU": "0",
-      "MO": "2",
+      "MO": "0",
       "LT": "3"
     }
   },
@@ -1771,7 +1771,7 @@
     "stats": {
       "AS": "1",
       "EU": "1",
-      "MO": "1",
+      "MO": "0",
       "LT": "2"
     }
   },
@@ -1891,7 +1891,7 @@
     "stats": {
       "AS": "2",
       "EU": "0",
-      "MO": "1",
+      "MO": "0",
       "LT": "2"
     }
   },
@@ -2035,7 +2035,7 @@
     "stats": {
       "AS": "1",
       "EU": "1",
-      "MO": "1",
+      "MO": "0",
       "LT": "2"
     }
   },
@@ -2099,7 +2099,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -2107,7 +2107,7 @@
     "stats": {
       "AS": "2",
       "EU": "0",
-      "MO": "2",
+      "MO": "0",
       "LT": "2"
     }
   },
@@ -2123,7 +2123,7 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "Inactive",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
@@ -2131,7 +2131,7 @@
     "stats": {
       "AS": "0",
       "EU": "2",
-      "MO": "2",
+      "MO": "0",
       "LT": "2"
     }
   },
@@ -2860,7 +2860,7 @@
     "company": "1er Voltigeurs \"Austerlitz\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal de Premier",
+    "rank": "Caporal Fourrier",
     "name": "ahlparet1234",
     "discordId": "<@1024891969639550976>",
     "kills": "",
@@ -3019,7 +3019,7 @@
     "stats": {
       "AS": "1",
       "EU": "0",
-      "MO": "1",
+      "MO": "0",
       "LT": "1"
     }
   },
@@ -3043,7 +3043,7 @@
     "stats": {
       "AS": "1",
       "EU": "0",
-      "MO": "1",
+      "MO": "0",
       "LT": "1"
     }
   },
@@ -3091,7 +3091,7 @@
     "stats": {
       "AS": "1",
       "EU": "0",
-      "MO": "1",
+      "MO": "0",
       "LT": "1"
     }
   }

@@ -408,6 +408,14 @@
     "date": "7/25/2023"
   },
   {
+    "username": "robloxraine23242",
+    "profileLink": "https://web.roblox.com/users/3014860814/profile",
+    "type": "veneration",
+    "label": "Rank 7",
+    "status": "Active",
+    "date": "9/23/2022"
+  },
+  {
     "username": "D3usJorge",
     "profileLink": "https://www.roblox.com/users/860498775/profile",
     "type": "veneration",
@@ -1147,9 +1155,9 @@
     "username": "2Sajeedur",
     "profileLink": "https://www.roblox.com/users/3001821576/profile",
     "type": "veneration",
-    "label": "Rank 11",
+    "label": "Rank 12",
     "status": "Active",
-    "date": "9/5/2026"
+    "date": "11/30/2026"
   },
   {
     "username": "UnfinishedGalaxies",
@@ -1163,8 +1171,8 @@
     "username": "cozmonest",
     "profileLink": "https://www.roblox.com/users/518548520/profile",
     "type": "veneration",
-    "label": "Rank 11",
-    "status": "Expired",
+    "label": "Rank 6",
+    "status": "Active",
     "date": "4/20/2026"
   },
   {
@@ -1267,9 +1275,9 @@
     "username": "coolboy1234_COOL",
     "profileLink": "https://www.roblox.com/users/426896904/profile",
     "type": "veneration",
-    "label": "Rank 10",
+    "label": "Rank 11",
     "status": "Active",
-    "date": "8/31/2026"
+    "date": "11/30/2026"
   },
   {
     "username": "BarclayForare",
@@ -1326,6 +1334,14 @@
     "label": "Rank 12",
     "status": "Active",
     "date": "6/27/2026"
+  },
+  {
+    "username": "robloxraine23242",
+    "profileLink": "https://www.roblox.com/users/3014860814/profile",
+    "type": "veneration",
+    "label": "Rank 8",
+    "status": "Expired",
+    "date": "6/12/2024"
   },
   {
     "username": "WhoIsLpd",
@@ -2819,7 +2835,7 @@
     "username": "fastthief_2",
     "profileLink": "https://www.roblox.com/users/6155614179/profile",
     "type": "veneration",
-    "label": "Rank 2",
+    "label": "Rank 3",
     "status": "Active",
     "date": "8/28/2026"
   },
@@ -3742,5 +3758,13 @@
     "label": "Rank 1",
     "status": "Active",
     "date": "11/29/2026"
+  },
+  {
+    "username": "Daniil_alovin",
+    "profileLink": "https://www.roblox.com/users/5015802868/profile",
+    "type": "veneration",
+    "label": "Rank 1",
+    "status": "Active",
+    "date": "11/30/2026"
   }
 ]
