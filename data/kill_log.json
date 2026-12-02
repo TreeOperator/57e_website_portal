@@ -6994,6 +6994,14 @@
       "assists": "1",
       "company": "1ER VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "13",
+      "deaths": "17",
+      "assists": "0",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "Strikersblade": [
@@ -7701,6 +7709,14 @@
       "kills": "48",
       "deaths": "49",
       "assists": "24",
+      "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "58",
+      "deaths": "40",
+      "assists": "19",
       "company": "2EME VOLTS",
       "points": "1"
     }
@@ -8635,6 +8651,14 @@
       "kills": "66",
       "deaths": "48",
       "assists": "7",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "52",
+      "deaths": "51",
+      "assists": "6",
       "company": "GRENS",
       "points": "1"
     }
@@ -10433,6 +10457,14 @@
       "assists": "14",
       "company": "GRENS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "72",
+      "deaths": "52",
+      "assists": "13",
+      "company": "GRENS",
+      "points": "1"
     }
   ],
   "Alynum": [
@@ -11610,6 +11642,14 @@
       "date": "28/11/2026",
       "kills": "65",
       "deaths": "63",
+      "assists": "17",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "65",
+      "deaths": "43",
       "assists": "17",
       "company": "GRENS",
       "points": "1"
@@ -13933,6 +13973,14 @@
       "deaths": "35",
       "assists": "0",
       "company": "1ER VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "11",
+      "deaths": "48",
+      "assists": "0",
+      "company": "2EME VOLTS",
       "points": "1"
     }
   ],
@@ -22678,6 +22726,14 @@
       "assists": "10",
       "company": "1ER VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "33",
+      "deaths": "27",
+      "assists": "18",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "TheColonelMajesty": [
@@ -23811,6 +23867,14 @@
       "kills": "57",
       "deaths": "46",
       "assists": "9",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "57",
+      "deaths": "61",
+      "assists": "20",
       "company": "GRENS",
       "points": "1"
     }
@@ -27545,6 +27609,14 @@
       "assists": "1",
       "company": "2EME VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "11",
+      "deaths": "35",
+      "assists": "3",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "Imabadplayer_123": [
@@ -30254,6 +30326,14 @@
       "assists": "8",
       "company": "1ER VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "73",
+      "deaths": "45",
+      "assists": "13",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "johnnybarrett": [
@@ -32092,6 +32172,14 @@
       "deaths": "43",
       "assists": "6",
       "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "53",
+      "deaths": "55",
+      "assists": "9",
+      "company": "GRENS",
       "points": "1"
     }
   ],
@@ -36591,6 +36679,14 @@
       "assists": "8",
       "company": "1ER VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "46",
+      "deaths": "47",
+      "assists": "19",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "giabao571": [
@@ -39326,6 +39422,14 @@
       "assists": "10",
       "company": "1ER FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "41",
+      "deaths": "44",
+      "assists": "6",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "MonkeyName_9": [
@@ -40417,6 +40521,14 @@
       "assists": "0",
       "company": "2EME FUS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "49",
+      "deaths": "47",
+      "assists": "0",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "tefimac": [
@@ -42730,6 +42842,49 @@
       "points": "1"
     }
   ],
+  "gojp130": [
+    {
+      "date": "22/12/2025",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "11",
+      "battles": 11
+    },
+    {
+      "date": "16/04/2026",
+      "kills": "57",
+      "deaths": "56",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "17/04/2026",
+      "kills": "48",
+      "deaths": "48",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "18/04/2026",
+      "kills": "52",
+      "deaths": "60",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "26/04/2026",
+      "kills": "0",
+      "deaths": "0",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    }
+  ],
   "qwerty100255": [
     {
       "date": "22/12/2025",
@@ -42966,6 +43121,14 @@
       "kills": "44",
       "deaths": "43",
       "assists": "5",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "31",
+      "deaths": "36",
+      "assists": "7",
       "company": "GRENS",
       "points": "1"
     }
@@ -43487,6 +43650,33 @@
       "deaths": "60",
       "assists": "40",
       "company": "",
+      "points": "1"
+    }
+  ],
+  "MRPEANUT12334": [
+    {
+      "date": "22/12/2025",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "3",
+      "battles": 3
+    },
+    {
+      "date": "21/11/2026",
+      "kills": "41",
+      "deaths": "46",
+      "assists": "14",
+      "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "46",
+      "deaths": "59",
+      "assists": "22",
+      "company": "3EME FUS",
       "points": "1"
     }
   ],
@@ -45040,6 +45230,14 @@
       "deaths": "52",
       "assists": "19",
       "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "59",
+      "deaths": "50",
+      "assists": "14",
+      "company": "1ER FUS",
       "points": "1"
     }
   ],
@@ -46768,6 +46966,14 @@
       "kills": "50",
       "deaths": "40",
       "assists": "30",
+      "company": "1ER FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "50",
+      "deaths": "53",
+      "assists": "28",
       "company": "1ER FUS",
       "points": "1"
     }
@@ -55788,6 +55994,14 @@
       "assists": "1",
       "company": "GRENS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "57",
+      "deaths": "43",
+      "assists": "15",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "General_LanceOC7": [
@@ -63751,6 +63965,14 @@
       "assists": "7",
       "company": "2EME VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "46",
+      "deaths": "38",
+      "assists": "2",
+      "company": "2EME VOLTS",
+      "points": "2"
     }
   ],
   "StuSpectular": [
@@ -68367,6 +68589,14 @@
       "assists": "13",
       "company": "1ER FUS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "61",
+      "deaths": "35",
+      "assists": "19",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "JBangerPants": [
@@ -69571,6 +69801,14 @@
       "deaths": "37",
       "assists": "16",
       "company": "4EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "46",
+      "deaths": "42",
+      "assists": "19",
+      "company": "1ER FUS",
       "points": "1"
     }
   ],
@@ -72946,6 +73184,14 @@
       "assists": "4",
       "company": "GRENS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "47",
+      "deaths": "51",
+      "assists": "7",
+      "company": "GRENS",
+      "points": "1"
     }
   ],
   "CoolBananaGuyRocks": [
@@ -74299,6 +74545,14 @@
       "kills": "66",
       "deaths": "91",
       "assists": "17",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "52",
+      "deaths": "55",
+      "assists": "9",
       "company": "GRENS",
       "points": "1"
     }
@@ -82992,6 +83246,14 @@
       "assists": "4",
       "company": "2EME VOLTS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "42",
+      "deaths": "32",
+      "assists": "15",
+      "company": "2EME VOLTS",
+      "points": "2"
     }
   ],
   "MJack_100": [
@@ -83771,6 +84033,14 @@
       "kills": "69",
       "deaths": "85",
       "assists": "5",
+      "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "40",
+      "deaths": "45",
+      "assists": "6",
       "company": "2EME VOLTS",
       "points": "1"
     }
@@ -87921,6 +88191,14 @@
       "assists": "5",
       "company": "4EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "24",
+      "deaths": "35",
+      "assists": "7",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "RedsLitterary": [
@@ -89884,6 +90162,14 @@
       "assists": "9",
       "company": "2EME VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "63",
+      "deaths": "43",
+      "assists": "14",
+      "company": "2EME VOLTS",
+      "points": "1"
     }
   ],
   "10bddd": [
@@ -90094,6 +90380,14 @@
       "kills": "23",
       "deaths": "39",
       "assists": "20",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "27",
+      "deaths": "50",
+      "assists": "24",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -90489,6 +90783,14 @@
       "kills": "25",
       "deaths": "35",
       "assists": "5",
+      "company": "1ER VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "38",
+      "deaths": "33",
+      "assists": "12",
       "company": "1ER VOLTS",
       "points": "1"
     }
@@ -92703,6 +93005,14 @@
       "kills": "30",
       "deaths": "29",
       "assists": "8",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "23",
+      "deaths": "18",
+      "assists": "2",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -109994,6 +110304,14 @@
       "assists": "2",
       "company": "2EME FUS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "40",
+      "deaths": "38",
+      "assists": "0",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "CaptGeneral_Greg": [
@@ -111310,6 +111628,14 @@
       "kills": "40",
       "deaths": "42",
       "assists": "6",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "34",
+      "deaths": "46",
+      "assists": "19",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -112724,6 +113050,14 @@
       "kills": "52",
       "deaths": "42",
       "assists": "5",
+      "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "51",
+      "deaths": "39",
+      "assists": "11",
       "company": "2EME VOLTS",
       "points": "1"
     }
@@ -122388,6 +122722,14 @@
       "assists": "1",
       "company": "2EME VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "82",
+      "deaths": "39",
+      "assists": "8",
+      "company": "2EME VOLTS",
+      "points": "1"
     }
   ],
   "UniversalGabe": [
@@ -124691,6 +125033,14 @@
       "kills": "35",
       "deaths": "63",
       "assists": "1",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "29",
+      "deaths": "61",
+      "assists": "6",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -130688,6 +131038,14 @@
       "assists": "8",
       "company": "2EME VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "41",
+      "deaths": "42",
+      "assists": "7",
+      "company": "2EME VOLTS",
+      "points": "2"
     }
   ],
   "Kunvu31102005": [
@@ -132501,6 +132859,14 @@
       "kills": "71",
       "deaths": "50",
       "assists": "20",
+      "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "89",
+      "deaths": "54",
+      "assists": "24",
       "company": "2EME VOLTS",
       "points": "1"
     }
@@ -135215,6 +135581,14 @@
       "assists": "32",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "53",
+      "deaths": "34",
+      "assists": "20",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "Aslivety": [
@@ -135989,6 +136363,14 @@
       "kills": "29",
       "deaths": "46",
       "assists": "8",
+      "company": "1ER VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "27",
+      "deaths": "35",
+      "assists": "17",
       "company": "1ER VOLTS",
       "points": "1"
     }
@@ -144970,6 +145352,14 @@
       "assists": "12",
       "company": "GRENS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "2",
+      "deaths": "6",
+      "assists": "4",
+      "company": "GRENS",
+      "points": "1"
     }
   ],
   "hew_ey": [
@@ -147756,6 +148146,14 @@
       "assists": "12",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "37",
+      "deaths": "34",
+      "assists": "7",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "roblox_gglol3": [
@@ -149992,6 +150390,14 @@
       "assists": "2",
       "company": "2EME VOLTS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "36",
+      "deaths": "47",
+      "assists": "3",
+      "company": "2EME VOLTS",
+      "points": "1"
     }
   ],
   "FugdeDaGreat": [
@@ -166404,6 +166810,14 @@
       "assists": "15",
       "company": "3EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "55",
+      "deaths": "48",
+      "assists": "21",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "shi_ai1": [
@@ -167638,6 +168052,14 @@
       "kills": "40",
       "deaths": "70",
       "assists": "7",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "43",
+      "deaths": "41",
+      "assists": "10",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -170996,24 +171418,6 @@
       "points": "1"
     }
   ],
-  "ILOVEMYWIFE2309": [
-    {
-      "date": "05/06/2026",
-      "kills": "28",
-      "deaths": "32",
-      "assists": "17",
-      "company": "",
-      "points": "1"
-    },
-    {
-      "date": "26/11/2026",
-      "kills": "37",
-      "deaths": "42",
-      "assists": "5",
-      "company": "3EME FUS",
-      "points": "1"
-    }
-  ],
   "JefferyVonGrisch": [
     {
       "date": "05/06/2026",
@@ -172604,6 +173008,14 @@
       "kills": "66",
       "deaths": "44",
       "assists": "13",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "60",
+      "deaths": "54",
+      "assists": "14",
       "company": "GRENS",
       "points": "1"
     }
@@ -179840,6 +180252,14 @@
       "assists": "15",
       "company": "1ER FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "69",
+      "deaths": "47",
+      "assists": "21",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "vieriii12": [
@@ -180774,6 +181194,14 @@
       "assists": "2",
       "company": "2EME FUS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "75",
+      "deaths": "48",
+      "assists": "3",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "SlowLifeX": [
@@ -181266,6 +181694,14 @@
       "kills": "30",
       "deaths": "39",
       "assists": "0",
+      "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "55",
+      "deaths": "45",
+      "assists": "1",
       "company": "2EME FUS",
       "points": "1"
     }
@@ -181806,6 +182242,14 @@
       "assists": "15",
       "company": "4EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "25",
+      "deaths": "32",
+      "assists": "12",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "ballerop561logedoput": [
@@ -182342,6 +182786,14 @@
       "kills": "49",
       "deaths": "49",
       "assists": "9",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "56",
+      "deaths": "36",
+      "assists": "8",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -183350,6 +183802,14 @@
       "kills": "78",
       "deaths": "47",
       "assists": "2",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "63",
+      "deaths": "54",
+      "assists": "14",
       "company": "GRENS",
       "points": "1"
     }
@@ -184430,6 +184890,14 @@
       "kills": "50",
       "deaths": "39",
       "assists": "12",
+      "company": "1ER VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "61",
+      "deaths": "34",
+      "assists": "22",
       "company": "1ER VOLTS",
       "points": "1"
     }
@@ -186492,6 +186960,14 @@
       "assists": "26",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "73",
+      "deaths": "34",
+      "assists": "5",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "replxka": [
@@ -187028,6 +187504,14 @@
       "kills": "76",
       "deaths": "109",
       "assists": "39",
+      "company": "1ER FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "63",
+      "deaths": "57",
+      "assists": "14",
       "company": "1ER FUS",
       "points": "1"
     }
@@ -187794,6 +188278,14 @@
       "kills": "57",
       "deaths": "48",
       "assists": "17",
+      "company": "1ER FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "60",
+      "deaths": "36",
+      "assists": "13",
       "company": "1ER FUS",
       "points": "1"
     }
@@ -192324,6 +192816,14 @@
       "assists": "11",
       "company": "3EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "22",
+      "deaths": "30",
+      "assists": "4",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "Aslynix": [
@@ -194068,6 +194568,14 @@
       "assists": "9",
       "company": "2EME VOLTS",
       "points": "2"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "71",
+      "deaths": "38",
+      "assists": "15",
+      "company": "2EME VOLTS",
+      "points": "1"
     }
   ],
   "Maxim678914": [
@@ -194720,6 +195228,14 @@
       "kills": "91",
       "deaths": "112",
       "assists": "18",
+      "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "56",
+      "deaths": "45",
+      "assists": "16",
       "company": "2EME VOLTS",
       "points": "1"
     }
@@ -195808,6 +196324,14 @@
       "kills": "66",
       "deaths": "68",
       "assists": "5",
+      "company": "1ER VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "57",
+      "deaths": "36",
+      "assists": "16",
       "company": "1ER VOLTS",
       "points": "1"
     }
@@ -198452,6 +198976,14 @@
       "assists": "4",
       "company": "3EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "28",
+      "deaths": "45",
+      "assists": "15",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "StockholmFidger": [
@@ -199046,6 +199578,14 @@
       "kills": "46",
       "deaths": "45",
       "assists": "5",
+      "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "55",
+      "deaths": "40",
+      "assists": "9",
       "company": "2EME VOLTS",
       "points": "1"
     }
@@ -199940,6 +200480,14 @@
       "kills": "38",
       "deaths": "37",
       "assists": "15",
+      "company": "1ER FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "64",
+      "deaths": "34",
+      "assists": "33",
       "company": "1ER FUS",
       "points": "1"
     }
@@ -201638,6 +202186,14 @@
       "kills": "45",
       "deaths": "33",
       "assists": "3",
+      "company": "1ER VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "42",
+      "deaths": "38",
+      "assists": "18",
       "company": "1ER VOLTS",
       "points": "1"
     }
@@ -203714,6 +204270,14 @@
       "assists": "7",
       "company": "GRENS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "77",
+      "deaths": "52",
+      "assists": "13",
+      "company": "GRENS",
+      "points": "1"
     }
   ],
   "LinYaungThanyluka": [
@@ -204752,6 +205316,14 @@
       "assists": "4",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "64",
+      "deaths": "52",
+      "assists": "13",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "VolunderrOrigin": [
@@ -205252,6 +205824,14 @@
       "kills": "53",
       "deaths": "63",
       "assists": "18",
+      "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "55",
+      "deaths": "42",
+      "assists": "2",
       "company": "2EME FUS",
       "points": "1"
     }
@@ -205806,6 +206386,14 @@
       "assists": "16",
       "company": "1ER VOLTS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "48",
+      "deaths": "33",
+      "assists": "37",
+      "company": "1ER VOLTS",
+      "points": "1"
     }
   ],
   "scr_erros": [
@@ -206016,6 +206604,14 @@
       "kills": "62",
       "deaths": "44",
       "assists": "13",
+      "company": "1ER FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "98",
+      "deaths": "42",
+      "assists": "21",
       "company": "1ER FUS",
       "points": "1"
     }
@@ -206548,6 +207144,14 @@
       "kills": "48",
       "deaths": "42",
       "assists": "0",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "42",
+      "deaths": "61",
+      "assists": "4",
       "company": "GRENS",
       "points": "1"
     }
@@ -207220,6 +207824,14 @@
       "assists": "13",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "82",
+      "deaths": "64",
+      "assists": "18",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "Dev_korea0meter": [
@@ -207449,6 +208061,14 @@
       "date": "21/11/2026",
       "kills": "75",
       "deaths": "51",
+      "assists": "22",
+      "company": "GRENS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "77",
+      "deaths": "56",
       "assists": "22",
       "company": "GRENS",
       "points": "1"
@@ -207860,6 +208480,14 @@
       "assists": "23",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "73",
+      "deaths": "55",
+      "assists": "10",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "Ilikemilk4k": [
@@ -208126,6 +208754,14 @@
       "assists": "26",
       "company": "1ER FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "59",
+      "deaths": "23",
+      "assists": "9",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "Alep_906": [
@@ -208279,6 +208915,14 @@
       "deaths": "65",
       "assists": "17",
       "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "57",
+      "deaths": "34",
+      "assists": "15",
+      "company": "1ER FUS",
       "points": "1"
     }
   ],
@@ -209384,6 +210028,14 @@
       "assists": "13",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "74",
+      "deaths": "52",
+      "assists": "5",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "DMJANDUG123G_918": [
@@ -209806,6 +210458,14 @@
       "assists": "29",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "65",
+      "deaths": "41",
+      "assists": "5",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "THE_LUCKIEST838": [
@@ -210068,6 +210728,14 @@
       "assists": "1",
       "company": "3EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "22",
+      "deaths": "36",
+      "assists": "5",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "Soccer_Lover986": [
@@ -210313,6 +210981,14 @@
       "deaths": "34",
       "assists": "10",
       "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "37",
+      "deaths": "43",
+      "assists": "8",
+      "company": "1ER FUS",
       "points": "1"
     }
   ],
@@ -211282,6 +211958,14 @@
       "assists": "8",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "70",
+      "deaths": "50",
+      "assists": "11",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "Tibbs_007": [
@@ -211447,6 +212131,14 @@
       "deaths": "59",
       "assists": "8",
       "company": "4EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "50",
+      "deaths": "44",
+      "assists": "5",
+      "company": "1ER FUS",
       "points": "1"
     }
   ],
@@ -211930,6 +212622,14 @@
       "assists": "21",
       "company": "3EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "49",
+      "deaths": "34",
+      "assists": "21",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "rawmango_6767": [
@@ -212144,6 +212844,14 @@
       "assists": "16",
       "company": "1ER FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "55",
+      "deaths": "37",
+      "assists": "27",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "rblian2233": [
@@ -212202,6 +212910,14 @@
       "kills": "68",
       "deaths": "59",
       "assists": "20",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "36",
+      "deaths": "42",
+      "assists": "19",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -212430,6 +213146,14 @@
       "assists": "10",
       "company": "2EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "79",
+      "deaths": "47",
+      "assists": "7",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "666TerraSan666": [
@@ -212572,6 +213296,14 @@
       "kills": "39",
       "deaths": "38",
       "assists": "9",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "59",
+      "deaths": "43",
+      "assists": "36",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -212727,6 +213459,14 @@
       "deaths": "39",
       "assists": "5",
       "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "67",
+      "deaths": "29",
+      "assists": "4",
+      "company": "2EME FUS",
       "points": "1"
     }
   ],
@@ -212944,6 +213684,14 @@
       "assists": "3",
       "company": "4EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "26",
+      "deaths": "42",
+      "assists": "6",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "Baldegg001": [
@@ -213054,6 +213802,14 @@
       "assists": "16",
       "company": "4EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "55",
+      "deaths": "45",
+      "assists": "34",
+      "company": "1ER FUS",
+      "points": "1"
     }
   ],
   "hhereewithmee": [
@@ -213121,6 +213877,14 @@
       "deaths": "57",
       "assists": "6",
       "company": "2EME VOLTS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "52",
+      "deaths": "45",
+      "assists": "25",
+      "company": "3EME FUS",
       "points": "1"
     }
   ],
@@ -213194,6 +213958,14 @@
       "kills": "105",
       "deaths": "62",
       "assists": "7",
+      "company": "1ER FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "59",
+      "deaths": "39",
+      "assists": "17",
       "company": "1ER FUS",
       "points": "1"
     }
@@ -213402,6 +214174,14 @@
       "kills": "26",
       "deaths": "47",
       "assists": "5",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "21",
+      "deaths": "46",
+      "assists": "16",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -213616,6 +214396,14 @@
       "assists": "6",
       "company": "4EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "15",
+      "deaths": "45",
+      "assists": "5",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "09yzk": [
@@ -213670,6 +214458,14 @@
       "kills": "61",
       "deaths": "52",
       "assists": "21",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "49",
+      "deaths": "39",
+      "assists": "15",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -213732,6 +214528,14 @@
       "assists": "20",
       "company": "3EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "66",
+      "deaths": "43",
+      "assists": "6",
+      "company": "2EME FUS",
+      "points": "1"
     }
   ],
   "Gamer_1284r": [
@@ -213758,6 +214562,14 @@
       "assists": "11",
       "company": "4EME FUS",
       "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "96",
+      "deaths": "55",
+      "assists": "35",
+      "company": "3EME FUS",
+      "points": "1"
     }
   ],
   "wantedguest503": [
@@ -213782,6 +214594,14 @@
       "kills": "83",
       "deaths": "52",
       "assists": "12",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "01/12/2026",
+      "kills": "78",
+      "deaths": "39",
+      "assists": "18",
       "company": "3EME FUS",
       "points": "1"
     }
@@ -213993,6 +214813,56 @@
       "deaths": "34",
       "assists": "25",
       "company": "4EME FUS",
+      "points": "1"
+    }
+  ],
+  "ProvidenceCentraI": [
+    {
+      "date": "01/12/2026",
+      "kills": "38",
+      "deaths": "31",
+      "assists": "26",
+      "company": "3EME FUS",
+      "points": "1"
+    }
+  ],
+  "CloudSerrano": [
+    {
+      "date": "01/12/2026",
+      "kills": "61",
+      "deaths": "46",
+      "assists": "23",
+      "company": "3EME FUS",
+      "points": "1"
+    }
+  ],
+  "robloxraine23242": [
+    {
+      "date": "01/12/2026",
+      "kills": "97",
+      "deaths": "45",
+      "assists": "33",
+      "company": "3EME FUS",
+      "points": "1"
+    }
+  ],
+  "Robloxianc4m7f1q9t": [
+    {
+      "date": "01/12/2026",
+      "kills": "8",
+      "deaths": "31",
+      "assists": "4",
+      "company": "3EME FUS",
+      "points": "1"
+    }
+  ],
+  "ariukachannel": [
+    {
+      "date": "01/12/2026",
+      "kills": "10",
+      "deaths": "13",
+      "assists": "7",
+      "company": "3EME FUS",
       "points": "1"
     }
   ]

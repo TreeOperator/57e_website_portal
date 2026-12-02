@@ -203,16 +203,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "Semi-Active",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
       "AS": "67",
-      "EU": "49",
-      "MO": "1",
-      "LT": "151"
+      "EU": "50",
+      "MO": "2",
+      "LT": "152"
     }
   },
   {
@@ -521,10 +521,10 @@
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "27",
+      "AS": "28",
       "EU": "15",
-      "MO": "0",
-      "LT": "46"
+      "MO": "1",
+      "LT": "47"
     }
   },
   {
@@ -539,16 +539,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "Semi-Active",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "19",
+      "AS": "21",
       "EU": "11",
-      "MO": "0",
-      "LT": "45"
+      "MO": "2",
+      "LT": "47"
     }
   },
   {
@@ -889,6 +889,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "1er Voltigeurs \"Austerlitz\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "IvanPetroteva112",
+    "discordId": "<@1534194268342583447>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "12",
+      "EU": "1",
+      "MO": "2",
+      "LT": "13"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -930,30 +954,6 @@
     "medal": "",
     "stats": {
       "AS": "0",
-      "EU": "1",
-      "MO": "0",
-      "LT": "11"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Voltigeurs \"Austerlitz\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "IvanPetroteva112",
-    "discordId": "<@1534194268342583447>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "10",
       "EU": "1",
       "MO": "0",
       "LT": "11"
@@ -1129,6 +1129,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "1er Fusiliers \"Les Terribles\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "Alep_906",
+    "discordId": "<@1379876922917650564>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "0",
+      "MO": "1",
+      "LT": "8"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "points": "",
     "position": "Recruteur",
@@ -1243,30 +1267,6 @@
     "stats": {
       "AS": "2",
       "EU": "1",
-      "MO": "0",
-      "LT": "7"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "Alep_906",
-    "discordId": "<@1379876922917650564>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "0",
       "MO": "0",
       "LT": "7"
     }
@@ -1801,12 +1801,12 @@
   },
   {
     "battalion": "recruitment",
-    "company": "",
+    "company": "Depot de Montbéliard",
     "points": "",
     "position": "Recruteur",
-    "rank": "",
+    "rank": "Conscrit",
     "name": "gojp130",
-    "discordId": "#N/A",
+    "discordId": "<@1432344710873223170>",
     "kills": "",
     "kpe": "",
     "kdr": "",
@@ -3001,10 +3001,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
+    "company": "",
     "points": "",
     "position": "Recruteur",
-    "rank": "Soldat de Premier",
+    "rank": "",
     "name": "ABzSHOPx31284",
     "discordId": "<@1550841998955643021>",
     "kills": "",
@@ -3092,6 +3092,54 @@
       "AS": "1",
       "EU": "0",
       "MO": "0",
+      "LT": "1"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Soldat de Premier",
+    "name": "KDGaming13",
+    "discordId": "<@1239901268537774131>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "0",
+      "MO": "1",
+      "LT": "1"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "",
+    "name": "MonneyOrBan",
+    "discordId": "#N/A",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "0",
+      "EU": "1",
+      "MO": "1",
       "LT": "1"
     }
   }
