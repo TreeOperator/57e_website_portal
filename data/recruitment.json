@@ -289,30 +289,6 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "Your_internetboy",
-    "discordId": "<@1357706941266395178>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Silver",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "23"
-    }
-  },
-  {
-    "battalion": "recruitment",
     "company": "1er Voltigeurs \"Austerlitz\"",
     "points": "",
     "position": "Recruteur",
@@ -473,10 +449,10 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "4",
+      "AS": "6",
       "EU": "",
-      "MO": "3",
-      "LT": "22"
+      "MO": "5",
+      "LT": "24"
     }
   },
   {
@@ -697,6 +673,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "1er Voltigeurs \"Austerlitz\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "IvanPetroteva112",
+    "discordId": "<@1534194268342583447>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "6",
+      "EU": "",
+      "MO": "6",
+      "LT": "16"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
@@ -721,6 +721,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Lieutenant",
+    "name": "powerwizardy",
+    "discordId": "<@992789193212317726>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
+      "LT": "13"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "3eme Fusiliers \"Rivoli\"",
     "points": "",
     "position": "Recruteur",
@@ -741,30 +765,6 @@
       "EU": "",
       "MO": "0",
       "LT": "13"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "Grenadiers de Amiens \"Leipzig\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Lieutenant",
-    "name": "powerwizardy",
-    "discordId": "<@992789193212317726>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "12"
     }
   },
   {
@@ -889,30 +889,6 @@
   },
   {
     "battalion": "recruitment",
-    "company": "1er Voltigeurs \"Austerlitz\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "IvanPetroteva112",
-    "discordId": "<@1534194268342583447>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "3",
-      "EU": "",
-      "MO": "3",
-      "LT": "13"
-    }
-  },
-  {
-    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -932,6 +908,30 @@
       "AS": "0",
       "EU": "",
       "MO": "0",
+      "LT": "11"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "2eme Fusiliers \"La Martinique\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Sergent",
+    "name": "ChanHei2047secondacc",
+    "discordId": "<@867707468305661982>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
       "LT": "11"
     }
   },
@@ -957,30 +957,6 @@
       "EU": "",
       "MO": "0",
       "LT": "0"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Sergent",
-    "name": "ChanHei2047secondacc",
-    "discordId": "<@867707468305661982>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "10"
     }
   },
   {
@@ -1725,6 +1701,30 @@
       "EU": "",
       "MO": "0",
       "LT": "2"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal",
+    "name": "migfonso",
+    "discordId": "<@975334337572667422>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "2",
+      "EU": "",
+      "MO": "0",
+      "LT": "0"
     }
   },
   {
@@ -3078,7 +3078,7 @@
     "position": "Recruteur",
     "rank": "",
     "name": "aintreadallat",
-    "discordId": "#N/A",
+    "discordId": "<@982903612311207956>",
     "kills": "",
     "kpe": "",
     "kdr": "",
@@ -3127,30 +3127,6 @@
     "rank": "",
     "name": "MonneyOrBan",
     "discordId": "#N/A",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "1",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal",
-    "name": "migfonso",
-    "discordId": "<@975334337572667422>",
     "kills": "",
     "kpe": "",
     "kdr": "",

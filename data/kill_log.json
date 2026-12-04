@@ -215682,6 +215682,32 @@
       "points": "1"
     }
   ],
+  "aintreadallat": [
+    {
+      "date": "25/11/2026",
+      "kills": "12",
+      "deaths": "35",
+      "assists": "0",
+      "company": "3EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "26/11/2026",
+      "kills": "40",
+      "deaths": "29",
+      "assists": "2",
+      "company": "2EME FUS",
+      "points": "1"
+    },
+    {
+      "date": "28/11/2026",
+      "kills": "48",
+      "deaths": "49",
+      "assists": "9",
+      "company": "3EME FUS",
+      "points": "1"
+    }
+  ],
   "ASTEROID6260": [
     {
       "date": "26/11/2026",
