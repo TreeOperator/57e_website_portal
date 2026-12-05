@@ -34,8 +34,8 @@
     "robloxLink": "https://www.roblox.com/users/4093904321/profile",
     "points": "44",
     "missing": "FALSE",
-    "returningUsername": "SawRayTh12",
-    "returningDiscId": "<@936429154046472232>",
+    "returningUsername": "undertale0228",
+    "returningDiscId": "<@1144372625980784792>",
     "notes": ""
   },
   {
@@ -47,8 +47,8 @@
     "robloxLink": "https://www.roblox.com/users/394140236/profile",
     "points": "322",
     "missing": "FALSE",
-    "returningUsername": "undertale0228",
-    "returningDiscId": "<@1144372625980784792>",
+    "returningUsername": "johnarthur123a",
+    "returningDiscId": "<@1379057119134879796>",
     "notes": ""
   },
   {
@@ -60,8 +60,8 @@
     "robloxLink": "https://www.roblox.com/users/119575853/profile",
     "points": "162",
     "missing": "FALSE",
-    "returningUsername": "johnarthur123a",
-    "returningDiscId": "<@1379057119134879796>",
+    "returningUsername": "blockperce28",
+    "returningDiscId": "<@1357706941266395178>",
     "notes": ""
   },
   {
@@ -73,8 +73,8 @@
     "robloxLink": "https://www.roblox.com/users/277639335/profile",
     "points": "396",
     "missing": "FALSE",
-    "returningUsername": "blockperce28",
-    "returningDiscId": "<@1357706941266395178>",
+    "returningUsername": "UseStarCodeFireball",
+    "returningDiscId": "<@857176081307009024>",
     "notes": ""
   },
   {
@@ -86,8 +86,8 @@
     "robloxLink": "https://www.roblox.com/users/1192052175/profile",
     "points": "298",
     "missing": "FALSE",
-    "returningUsername": "UseStarCodeFireball",
-    "returningDiscId": "<@857176081307009024>",
+    "returningUsername": "miqael0701",
+    "returningDiscId": "<@1444848612981997588>",
     "notes": ""
   },
   {
@@ -99,8 +99,8 @@
     "robloxLink": "https://www.roblox.com/users/1128557001/profile",
     "points": "405",
     "missing": "FALSE",
-    "returningUsername": "miqael0701",
-    "returningDiscId": "<@1444848612981997588>",
+    "returningUsername": "",
+    "returningDiscId": "",
     "notes": ""
   },
   {
@@ -1718,7 +1718,7 @@
   {
     "rank": "B4. Adjudant Sous-Officier",
     "company": "2eme Fusiliers \"La Martinique\"",
-    "position": "Etat Major",
+    "position": "Full Ranker",
     "name": "Pop_SamBlade",
     "discordId": "<@882933170025156618>",
     "robloxLink": "https://www.roblox.com/users/3889066636/profile",
@@ -12130,13 +12130,13 @@
   },
   {
     "rank": "A4. Caporal de Premier",
-    "company": "not found",
+    "company": "2eme Fusiliers \"La Martinique\"",
     "position": "Full Ranker",
     "name": "SawRayTh12",
     "discordId": "<@936429154046472232>",
     "robloxLink": "https://www.roblox.com/users/2488808083/profile",
     "points": "19",
-    "missing": "TRUE",
+    "missing": "FALSE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -24791,7 +24791,7 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "napolon5thregiment",
@@ -24830,8 +24830,8 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "xi4vanstop",
     "discordId": "<@1076894105960980501>",
@@ -24960,7 +24960,7 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "Dahee12354",
@@ -25012,7 +25012,7 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "Teddy_bear79111",
@@ -25038,7 +25038,7 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "xXK_mZaza007Xx",
@@ -25103,7 +25103,7 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "EdwinTse0930",
@@ -25155,7 +25155,7 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "Drago_FireKnight",
@@ -25168,8 +25168,8 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "TheMilkyDonut",
     "discordId": "<@1032974292767473666>",
@@ -25246,8 +25246,8 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "Gunboi2950",
     "discordId": "<@1195308701658120222>",
@@ -25265,6 +25265,266 @@
     "name": "xtl89",
     "discordId": "<@1578455951545995388>",
     "robloxLink": "https://www.roblox.com/users/4869982873/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Mr_coem12",
+    "discordId": "<@1208009950635368459>",
+    "robloxLink": "https://www.roblox.com/users/4863805502/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Trial Ranker",
+    "name": "PachinkoSilver",
+    "discordId": "<@1570407086356168818>",
+    "robloxLink": "https://www.roblox.com/users/11959836384/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Mercs",
+    "position": "Merc",
+    "name": "Macandcheese53985",
+    "discordId": "<@1232586669644058679>",
+    "robloxLink": "https://www.roblox.com/users/2995325551/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Mercs",
+    "position": "Merc",
+    "name": "Vodolav_Altair",
+    "discordId": "<@1189935343798067251>",
+    "robloxLink": "https://www.roblox.com/users/5336615986/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A1. Soldat",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "MR_BlackCashier",
+    "discordId": "<@1349228673487601740>",
+    "robloxLink": "https://www.roblox.com/users/5836140283/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A1. Soldat",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Sert1423",
+    "discordId": "<@580466137158910048>",
+    "robloxLink": "https://www.roblox.com/users/114171952/profile",
+    "points": "26",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Trial Ranker",
+    "name": "victorissosad",
+    "discordId": "<@1283421159672778845>",
+    "robloxLink": "https://www.roblox.com/users/4679436481/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A5. Caporal Fourrier",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Normalguy123304",
+    "discordId": "<@1534473388385505381>",
+    "robloxLink": "https://www.roblox.com/users/11348391505/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Memeyo277",
+    "discordId": "<@1211852111759810590>",
+    "robloxLink": "https://www.roblox.com/users/3142589457/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "liamsantisol",
+    "discordId": "<@1555966985496699063>",
+    "robloxLink": "https://www.roblox.com/users/1801028362/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "janossajt43",
+    "discordId": "<@763061777122459699>",
+    "robloxLink": "https://www.roblox.com/users/1332098036/profile",
+    "points": "1",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A5. Caporal Fourrier",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Fuswewe",
+    "discordId": "<@1449076484688969798>",
+    "robloxLink": "https://www.roblox.com/users/1146645095/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "InfantariaRegular",
+    "discordId": "<@1394109243321221211>",
+    "robloxLink": "https://www.roblox.com/users/3404708047/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "ahxhhzhzhz",
+    "discordId": "<@1578452647717900444>",
+    "robloxLink": "https://www.roblox.com/users/11246709452/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "VulcronXED",
+    "discordId": "<@1550847307719770145>",
+    "robloxLink": "https://www.roblox.com/users/9030841558/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Kennnyisbroke",
+    "discordId": "<@1435154560757796884>",
+    "robloxLink": "https://www.roblox.com/users/4439034011/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "EntanchedGamer",
+    "discordId": "<@993167729085386802>",
+    "robloxLink": "https://www.roblox.com/users/4325298310/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "ammarirfan1238",
+    "discordId": "<@1496869556864548974>",
+    "robloxLink": "https://www.roblox.com/users/5540951121/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Trial Ranker",
+    "name": "gnagamer_leader",
+    "discordId": "<@1349228673487601740>",
+    "robloxLink": "https://www.roblox.com/users/1486083397/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "kenzie_123456789009",
+    "discordId": "<@1544698310466474058>",
+    "robloxLink": "https://www.roblox.com/users/11019553138/profile",
     "points": "0",
     "missing": "FALSE",
     "returningUsername": "",

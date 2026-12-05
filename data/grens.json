@@ -716,7 +716,7 @@
     "kdr": "0.86",
     "activity": "1",
     "activityPct": "33%",
-    "loa": "FALSE",
+    "loa": "TRUE",
     "grade": "D",
     "attendance": {
       "11/30": "",

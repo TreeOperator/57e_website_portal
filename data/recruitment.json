@@ -241,6 +241,54 @@
   },
   {
     "battalion": "recruitment",
+    "company": "2eme Voltigeurs \"Arcole\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "Your_Internetboy",
+    "discordId": "<@1357706941266395178>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Silver",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
+      "LT": "24"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "2eme Voltigeurs \"Arcole\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "Your_InternetBoy",
+    "discordId": "<@1357706941266395178>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Silver",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
+      "LT": "24"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -261,30 +309,6 @@
       "EU": "",
       "MO": "0",
       "LT": "16"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "Your_Internetboy",
-    "discordId": "<@1357706941266395178>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Silver",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "23"
     }
   },
   {
@@ -473,10 +497,10 @@
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "4",
+      "AS": "6",
       "EU": "",
-      "MO": "2",
-      "LT": "29"
+      "MO": "3",
+      "LT": "30"
     }
   },
   {
@@ -689,10 +713,10 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "6",
+      "AS": "8",
       "EU": "",
-      "MO": "6",
-      "LT": "16"
+      "MO": "8",
+      "LT": "18"
     }
   },
   {
@@ -1489,6 +1513,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal",
+    "name": "migfonso",
+    "discordId": "<@975334337572667422>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "3",
+      "EU": "",
+      "MO": "0",
+      "LT": "0"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -1708,23 +1756,23 @@
     "company": "3eme Fusiliers \"Rivoli\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal",
-    "name": "migfonso",
-    "discordId": "<@975334337572667422>",
+    "rank": "Soldat de Premier",
+    "name": "KDGaming13",
+    "discordId": "<@1239901268537774131>",
     "kills": "",
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "Semi-Active",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "2",
+      "AS": "3",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "2",
+      "LT": "2"
     }
   },
   {
@@ -2130,6 +2178,30 @@
     "medal": "",
     "stats": {
       "AS": "0",
+      "EU": "",
+      "MO": "0",
+      "LT": "0"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Soldat de Premier",
+    "name": "hing3325",
+    "discordId": "<@1332200354841890866>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
       "EU": "",
       "MO": "0",
       "LT": "0"
@@ -3049,30 +3121,6 @@
   },
   {
     "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Soldat de Premier",
-    "name": "hing3325",
-    "discordId": "<@1332200354841890866>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
-    }
-  },
-  {
-    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -3092,30 +3140,6 @@
       "AS": "0",
       "EU": "",
       "MO": "0",
-      "LT": "1"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Soldat de Premier",
-    "name": "KDGaming13",
-    "discordId": "<@1239901268537774131>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "1",
-      "EU": "",
-      "MO": "1",
       "LT": "1"
     }
   },
