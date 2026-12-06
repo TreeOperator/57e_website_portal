@@ -860,7 +860,7 @@
     "profileLink": "https://www.roblox.com/users/2958536651/profile",
     "type": "veneration",
     "label": "Rank 12",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/8/2026"
   },
   {
@@ -1036,7 +1036,7 @@
     "profileLink": "https://www.roblox.com/users/3486711327/profile",
     "type": "veneration",
     "label": "Rank 8",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/8/2026"
   },
   {
@@ -2668,7 +2668,7 @@
     "profileLink": "https://www.roblox.com/users/7363225945/profile",
     "type": "veneration",
     "label": "Rank 2",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/8/2026"
   },
   {
@@ -2976,6 +2976,14 @@
     "date": "11/6/2026"
   },
   {
+    "username": "ADWANZZ1",
+    "profileLink": "https://www.roblox.com/users/4755571326/profile",
+    "type": "veneration",
+    "label": "Rank 4",
+    "status": "Active",
+    "date": "12/4/2026"
+  },
+  {
     "username": "dodofatness1",
     "profileLink": "https://www.roblox.com/users/1494900396/profile",
     "type": "veneration",
@@ -3100,7 +3108,7 @@
     "profileLink": "https://www.roblox.com/users/3936477853/profile",
     "type": "veneration",
     "label": "Rank 1",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/8/2026"
   },
   {

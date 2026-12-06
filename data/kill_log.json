@@ -54026,6 +54026,25 @@
       "points": "1"
     }
   ],
+  "ILosTMyUsNM2": [
+    {
+      "date": "22/12/2025",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "1",
+      "battles": 1
+    },
+    {
+      "date": "29/11/2026",
+      "kills": "23",
+      "deaths": "34",
+      "assists": "8",
+      "company": "4EME FUS",
+      "points": "1"
+    }
+  ],
   "playlucario1219": [
     {
       "date": "22/12/2025",
@@ -62375,6 +62394,404 @@
       "deaths": "89",
       "assists": "17",
       "company": "GRENS",
+      "points": "1"
+    }
+  ],
+  "ADWANZZ1": [
+    {
+      "date": "22/12/2025",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "32",
+      "battles": 32
+    },
+    {
+      "date": "03/01/2026",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "1",
+      "battles": 1
+    },
+    {
+      "date": "16/01/2026",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "1",
+      "battles": 1
+    },
+    {
+      "date": "18/01/2026",
+      "kills": "",
+      "deaths": "",
+      "assists": "",
+      "company": "",
+      "points": "1",
+      "battles": 1
+    },
+    {
+      "date": "04/02/2026",
+      "kills": "27",
+      "deaths": "34",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "05/02/2026",
+      "kills": "33",
+      "deaths": "17",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "08/02/2026",
+      "kills": "33",
+      "deaths": "21",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "10/02/2026",
+      "kills": "31",
+      "deaths": "31",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "12/02/2026",
+      "kills": "29",
+      "deaths": "23",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "13/02/2026",
+      "kills": "22",
+      "deaths": "35",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "11/02/2026",
+      "kills": "37",
+      "deaths": "24",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "14/02/2026",
+      "kills": "25",
+      "deaths": "26",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "15/02/2026",
+      "kills": "25",
+      "deaths": "28",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "17/02/2026",
+      "kills": "42",
+      "deaths": "24",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "18/02/2026",
+      "kills": "65",
+      "deaths": "59",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "19/02/2026",
+      "kills": "71",
+      "deaths": "21",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "20/02/2026",
+      "kills": "43",
+      "deaths": "18",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "21/02/2026",
+      "kills": "46",
+      "deaths": "20",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "22/02/2026",
+      "kills": "23",
+      "deaths": "20",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "24/02/2026",
+      "kills": "40",
+      "deaths": "28",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "25/02/2026",
+      "kills": "36",
+      "deaths": "30",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "26/02/2026",
+      "kills": "42",
+      "deaths": "25",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "27/02/2026",
+      "kills": "47",
+      "deaths": "46",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "01/03/2026",
+      "kills": "24",
+      "deaths": "27",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "05/03/2026",
+      "kills": "32",
+      "deaths": "29",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "06/03/2026",
+      "kills": "41",
+      "deaths": "31",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "07/03/2026",
+      "kills": "36",
+      "deaths": "18",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "08/03/2026",
+      "kills": "36",
+      "deaths": "33",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "10/03/2026",
+      "kills": "45",
+      "deaths": "25",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "11/03/2026",
+      "kills": "48",
+      "deaths": "19",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "12/03/2026",
+      "kills": "48",
+      "deaths": "19",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "18/03/2026",
+      "kills": "61",
+      "deaths": "22",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "20/03/2026",
+      "kills": "39",
+      "deaths": "36",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "21/03/2026",
+      "kills": "39",
+      "deaths": "36",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "05/05/2026",
+      "kills": "40",
+      "deaths": "19",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "06/05/2026",
+      "kills": "43",
+      "deaths": "26",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "07/05/2026",
+      "kills": "42",
+      "deaths": "25",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "09/05/2026",
+      "kills": "47",
+      "deaths": "24",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "08/05/2026",
+      "kills": "36",
+      "deaths": "16",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "10/05/2026",
+      "kills": "25",
+      "deaths": "24",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "18/05/2026",
+      "kills": "47",
+      "deaths": "37",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "13/05/2026",
+      "kills": "43",
+      "deaths": "44",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "14/05/2026",
+      "kills": "40",
+      "deaths": "27",
+      "assists": "",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "15/05/2026",
+      "kills": "37",
+      "deaths": "28",
+      "assists": "25",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "16/05/2026",
+      "kills": "60",
+      "deaths": "31",
+      "assists": "25",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "17/05/2026",
+      "kills": "36",
+      "deaths": "17",
+      "assists": "19",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "10/07/2026",
+      "kills": "29",
+      "deaths": "35",
+      "assists": "13",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "30/07/2026",
+      "kills": "29",
+      "deaths": "22",
+      "assists": "5",
+      "company": "",
+      "points": "1"
+    },
+    {
+      "date": "13/08/2026",
+      "kills": "32",
+      "deaths": "25",
+      "assists": "9",
+      "company": "",
       "points": "1"
     }
   ],
