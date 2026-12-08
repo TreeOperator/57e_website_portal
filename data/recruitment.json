@@ -203,16 +203,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "Semi-Active",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "2",
+      "AS": "5",
       "EU": "",
-      "MO": "0",
-      "LT": "67"
+      "MO": "3",
+      "LT": "70"
     }
   },
   {
@@ -220,7 +220,7 @@
     "company": "2eme Voltigeurs \"Arcole\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Honorary Sergent",
+    "rank": "Sergent Major",
     "name": "Yurilici0us",
     "discordId": "<@886232463888777216>",
     "kills": "",
@@ -244,7 +244,7 @@
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal Fourrier",
+    "rank": "Caporal",
     "name": "Your_Internetboy",
     "discordId": "<@1357706941266395178>",
     "kills": "",
@@ -409,6 +409,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "1er Fusiliers \"Les Terribles\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "Lost_survivor1989",
+    "discordId": "<@1542106643725160530>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Bronze",
+    "stats": {
+      "AS": "8",
+      "EU": "",
+      "MO": "4",
+      "LT": "31"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "2eme Voltigeurs \"Arcole\"",
     "points": "",
     "position": "Recruteur",
@@ -429,30 +453,6 @@
       "EU": "",
       "MO": "0",
       "LT": "31"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "Lost_survivor1989",
-    "discordId": "<@1542106643725160530>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Bronze",
-    "stats": {
-      "AS": "7",
-      "EU": "",
-      "MO": "3",
-      "LT": "30"
     }
   },
   {
@@ -481,6 +481,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Adjudant Sous-Officier",
+    "name": "MnoanBoyo",
+    "discordId": "<@1457903108301520910>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "TRUE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Silver",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
+      "LT": "1"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "1er Voltigeurs \"Austerlitz\"",
     "points": "",
     "position": "Recruteur",
@@ -501,30 +525,6 @@
       "EU": "",
       "MO": "0",
       "LT": "25"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Adjudant",
-    "name": "MnoanBoyo",
-    "discordId": "<@1457903108301520910>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "TRUE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Silver",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
     }
   },
   {
@@ -697,10 +697,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal",
+    "rank": "",
     "name": "GhostKillerAtSide",
     "discordId": "<@1520770493320400948>",
     "kills": "",
@@ -889,6 +889,54 @@
   },
   {
     "battalion": "recruitment",
+    "company": "2eme Fusiliers \"La Martinique\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Sergent Major",
+    "name": "ChanHei2047secondacc",
+    "discordId": "<@867707468305661982>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "2",
+      "EU": "",
+      "MO": "1",
+      "LT": "11"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "migfonso",
+    "discordId": "<@975334337572667422>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "8",
+      "EU": "",
+      "MO": "1",
+      "LT": "1"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -908,30 +956,6 @@
       "AS": "0",
       "EU": "",
       "MO": "0",
-      "LT": "11"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Sergent",
-    "name": "ChanHei2047secondacc",
-    "discordId": "<@867707468305661982>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "1",
-      "EU": "",
-      "MO": "1",
       "LT": "11"
     }
   },
@@ -964,7 +988,7 @@
     "company": "1er Voltigeurs \"Austerlitz\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal de Premier",
+    "rank": "Caporal Fourrier",
     "name": "bruhguy6278",
     "discordId": "<@1569004315987681437>",
     "kills": "",
@@ -1105,10 +1129,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "2eme Voltigeurs \"Arcole\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal de Premier",
+    "rank": "Caporal Fourrier",
     "name": "Alep_906",
     "discordId": "<@1379876922917650564>",
     "kills": "",
@@ -1276,7 +1300,7 @@
     "company": "2eme Voltigeurs \"Arcole\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Sergent",
+    "rank": "Sergent Major",
     "name": "PresentMentor",
     "discordId": "<@1490930405325541496>",
     "kills": "",
@@ -1297,7 +1321,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "company": "2eme Fusiliers \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -1365,30 +1389,6 @@
       "EU": "",
       "MO": "0",
       "LT": "4"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal",
-    "name": "migfonso",
-    "discordId": "<@975334337572667422>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "4",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
     }
   },
   {
@@ -1729,10 +1729,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
+    "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Soldat de Premier",
+    "rank": "Caporal",
     "name": "KDGaming13",
     "discordId": "<@1239901268537774131>",
     "kills": "",
@@ -1900,7 +1900,7 @@
     "company": "2eme Voltigeurs \"Arcole\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Adjudant Sous-Officier",
+    "rank": "Sous-Lieutenant",
     "name": "1Tanyaaaaa",
     "discordId": "<@720559732175142932>",
     "kills": "",
@@ -2068,7 +2068,7 @@
     "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal Fourrier",
+    "rank": "Sergent",
     "name": "zombiepro1399",
     "discordId": "<@1051546762441146550>",
     "kills": "",
@@ -3025,10 +3025,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal Fourrier",
+    "rank": "",
     "name": "Mao_office1",
     "discordId": "<@1296416450264961085>",
     "kills": "",
