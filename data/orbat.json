@@ -134,7 +134,7 @@
   {
     "group": "Quartier Général des 1er Voltigeurs",
     "position": "Etat Major",
-    "rank": "Adjudant",
+    "rank": "Adjudant Sous-Officier",
     "name": "nexxustheirinco"
   },
   {
@@ -212,8 +212,8 @@
   {
     "group": "Quartier Général des 2eme Fusiliers",
     "position": "Commandant",
-    "rank": "Sous-Lieutenant",
-    "name": "S_Cormac"
+    "rank": "Adjutant",
+    "name": "G_wilym"
   },
   {
     "group": "Quartier Général des 2eme Fusiliers",
@@ -224,7 +224,7 @@
   {
     "group": "Quartier Général des 2eme Fusiliers",
     "position": "Etat Major",
-    "rank": "Adjudant Sous-Officer",
+    "rank": "Adjudant Sous-Officier",
     "name": "ArcoBoyo"
   },
   {
@@ -278,7 +278,7 @@
   {
     "group": "Quartier Général des 3eme Fusiliers",
     "position": "Etat Major",
-    "rank": "Adjudant Sous-Officer",
+    "rank": "Adjudant Sous-Officier",
     "name": "MnoanBoyo"
   },
   {

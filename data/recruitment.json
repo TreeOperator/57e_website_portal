@@ -257,7 +257,7 @@
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "3",
+      "AS": "4",
       "EU": "",
       "MO": "3",
       "LT": "26"
@@ -409,6 +409,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "MoneyOrBan",
+    "discordId": "<@323359894659006466>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "8",
+      "EU": "",
+      "MO": "5",
+      "LT": "24"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
@@ -425,10 +449,10 @@
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "8",
+      "AS": "9",
       "EU": "",
-      "MO": "4",
-      "LT": "31"
+      "MO": "5",
+      "LT": "32"
     }
   },
   {
@@ -453,30 +477,6 @@
       "EU": "",
       "MO": "0",
       "LT": "31"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "Grenadiers de Amiens \"Leipzig\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "MoneyOrBan",
-    "discordId": "<@323359894659006466>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "6",
-      "EU": "",
-      "MO": "5",
-      "LT": "24"
     }
   },
   {
@@ -601,7 +601,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
+    "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -689,7 +689,7 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "9",
+      "AS": "10",
       "EU": "",
       "MO": "9",
       "LT": "19"
@@ -889,6 +889,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "migfonso",
+    "discordId": "<@975334337572667422>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "9",
+      "EU": "",
+      "MO": "2",
+      "LT": "2"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "2eme Fusiliers \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
@@ -909,30 +933,6 @@
       "EU": "",
       "MO": "1",
       "LT": "11"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "migfonso",
-    "discordId": "<@975334337572667422>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "8",
-      "EU": "",
-      "MO": "1",
-      "LT": "1"
     }
   },
   {
@@ -1081,7 +1081,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
+    "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal",
@@ -1321,7 +1321,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Fusiliers \"Rivoli\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -1441,10 +1441,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
+    "company": "",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal de Premier",
+    "rank": "",
     "name": "zerriinnioz",
     "discordId": "<@1490916078904410172>",
     "kills": "",
@@ -3125,7 +3125,7 @@
     "points": "",
     "position": "Recruteur",
     "rank": "",
-    "name": "MonneyOrBan",
+    "name": "<@1163036545792626738>",
     "discordId": "#N/A",
     "kills": "",
     "kpe": "",
@@ -3137,7 +3137,7 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "2",
       "EU": "",
       "MO": "0",
       "LT": "0"
