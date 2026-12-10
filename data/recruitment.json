@@ -209,10 +209,10 @@
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "5",
+      "AS": "6",
       "EU": "",
-      "MO": "3",
-      "LT": "70"
+      "MO": "4",
+      "LT": "71"
     }
   },
   {
@@ -257,10 +257,10 @@
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "4",
+      "AS": "5",
       "EU": "",
-      "MO": "3",
-      "LT": "26"
+      "MO": "4",
+      "LT": "27"
     }
   },
   {
@@ -409,30 +409,6 @@
   },
   {
     "battalion": "recruitment",
-    "company": "Grenadiers de Amiens \"Leipzig\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "MoneyOrBan",
-    "discordId": "<@323359894659006466>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "8",
-      "EU": "",
-      "MO": "5",
-      "LT": "24"
-    }
-  },
-  {
-    "battalion": "recruitment",
     "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
@@ -453,6 +429,30 @@
       "EU": "",
       "MO": "5",
       "LT": "32"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "MoneyOrBan",
+    "discordId": "<@323359894659006466>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "8",
+      "EU": "",
+      "MO": "5",
+      "LT": "24"
     }
   },
   {
@@ -529,7 +529,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "1er Voltigeurs \"Austerlitz\"",
+    "company": "2eme Fusiliers \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -697,10 +697,10 @@
   },
   {
     "battalion": "recruitment",
-    "company": "",
+    "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "",
+    "rank": "Caporal",
     "name": "GhostKillerAtSide",
     "discordId": "<@1520770493320400948>",
     "kills": "",
@@ -765,6 +765,30 @@
       "EU": "",
       "MO": "0",
       "LT": "13"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "migfonso",
+    "discordId": "<@975334337572667422>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "12",
+      "EU": "",
+      "MO": "4",
+      "LT": "4"
     }
   },
   {
@@ -885,30 +909,6 @@
       "EU": "",
       "MO": "0",
       "LT": "9"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "migfonso",
-    "discordId": "<@975334337572667422>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "9",
-      "EU": "",
-      "MO": "2",
-      "LT": "2"
     }
   },
   {
@@ -1081,7 +1081,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "3eme Fusiliers \"Rivoli\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal",
@@ -2209,6 +2209,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal",
+    "name": "zubairFlavia",
+    "discordId": "<@1163036545792626738>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "2",
+      "EU": "",
+      "MO": "0",
+      "LT": "0"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -3121,12 +3145,12 @@
   },
   {
     "battalion": "recruitment",
-    "company": "",
+    "company": "1er Voltigeurs \"Austerlitz\"",
     "points": "",
     "position": "Recruteur",
-    "rank": "",
-    "name": "<@1163036545792626738>",
-    "discordId": "#N/A",
+    "rank": "Caporal",
+    "name": "ProvidenceCentraI",
+    "discordId": "<@1304728900932206616>",
     "kills": "",
     "kpe": "",
     "kdr": "",
@@ -3137,10 +3161,10 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "2",
+      "AS": "1",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "1",
+      "LT": "1"
     }
   }
 ]
