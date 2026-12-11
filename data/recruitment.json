@@ -361,7 +361,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Adjudant Sous-Officier",
@@ -529,7 +529,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -697,6 +697,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "migfonso",
+    "discordId": "<@975334337572667422>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Semi-Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "14",
+      "EU": "",
+      "MO": "4",
+      "LT": "4"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "1er Fusiliers \"Les Terribles\"",
     "points": "",
     "position": "Recruteur",
@@ -713,7 +737,7 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "1",
       "EU": "",
       "MO": "0",
       "LT": "11"
@@ -765,30 +789,6 @@
       "EU": "",
       "MO": "0",
       "LT": "13"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "migfonso",
-    "discordId": "<@975334337572667422>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "12",
-      "EU": "",
-      "MO": "4",
-      "LT": "4"
     }
   },
   {
@@ -913,7 +913,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Sergent Major",
@@ -1057,7 +1057,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal de Premier",
@@ -1201,7 +1201,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -1489,7 +1489,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -1657,7 +1657,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Adjudant Sous-Officier",
@@ -1705,7 +1705,7 @@
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Fusiliers \"La Martinique\"",
+    "company": "3eme Voltigeurs \"La Martinique\"",
     "points": "",
     "position": "Recruteur",
     "rank": "Caporal Fourrier",
@@ -2156,6 +2156,30 @@
       "AS": "0",
       "EU": "",
       "MO": "0",
+      "LT": "2"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "2eme Voltigeurs \"Arcole\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "dodofatness1",
+    "discordId": "<@1200012395767152670>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
       "LT": "2"
     }
   },
@@ -3079,30 +3103,6 @@
     "rank": "",
     "name": "ABzSHOPx31284",
     "discordId": "<@1550841998955643021>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "1"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "dodofatness1",
-    "discordId": "<@1200012395767152670>",
     "kills": "",
     "kpe": "",
     "kdr": "",
