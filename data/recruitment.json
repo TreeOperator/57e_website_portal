@@ -209,10 +209,10 @@
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "6",
+      "AS": "7",
       "EU": "",
-      "MO": "4",
-      "LT": "71"
+      "MO": "5",
+      "LT": "72"
     }
   },
   {
@@ -385,6 +385,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "1er Fusiliers \"Les Terribles\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "Lost_survivor1989",
+    "discordId": "<@1542106643725160530>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Active",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Bronze",
+    "stats": {
+      "AS": "11",
+      "EU": "",
+      "MO": "6",
+      "LT": "33"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "points": "",
     "position": "Recruteur",
@@ -405,30 +429,6 @@
       "EU": "",
       "MO": "0",
       "LT": "18"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "Lost_survivor1989",
-    "discordId": "<@1542106643725160530>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Bronze",
-    "stats": {
-      "AS": "9",
-      "EU": "",
-      "MO": "5",
-      "LT": "32"
     }
   },
   {
@@ -713,10 +713,10 @@
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "14",
+      "AS": "15",
       "EU": "",
-      "MO": "4",
-      "LT": "4"
+      "MO": "5",
+      "LT": "5"
     }
   },
   {
@@ -1753,6 +1753,30 @@
   },
   {
     "battalion": "recruitment",
+    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal",
+    "name": "zubairFlavia",
+    "discordId": "<@1163036545792626738>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "3",
+      "EU": "",
+      "MO": "0",
+      "LT": "0"
+    }
+  },
+  {
+    "battalion": "recruitment",
     "company": "",
     "points": "",
     "position": "Recruteur",
@@ -2226,30 +2250,6 @@
     "medal": "",
     "stats": {
       "AS": "1",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "Grenadiers de Amiens \"Leipzig\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal",
-    "name": "zubairFlavia",
-    "discordId": "<@1163036545792626738>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "2",
       "EU": "",
       "MO": "0",
       "LT": "0"
@@ -3151,6 +3151,30 @@
     "rank": "Caporal",
     "name": "ProvidenceCentraI",
     "discordId": "<@1304728900932206616>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "Inactive",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "1",
+      "EU": "",
+      "MO": "1",
+      "LT": "1"
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "",
+    "name": "Zeth5221",
+    "discordId": "<@2837958923306270750>",
     "kills": "",
     "kpe": "",
     "kdr": "",
