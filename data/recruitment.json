@@ -155,16 +155,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "13"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -179,16 +179,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "25"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -203,16 +203,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "7",
+      "AS": "",
       "EU": "",
-      "MO": "5",
-      "LT": "72"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -227,16 +227,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "10"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -251,16 +251,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "5",
+      "AS": "",
       "EU": "",
-      "MO": "4",
-      "LT": "27"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -275,16 +275,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "16"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -299,16 +299,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "25"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -323,16 +323,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "10"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -347,16 +347,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -371,64 +371,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "10"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal de Premier",
-    "name": "Lost_survivor1989",
-    "discordId": "<@1542106643725160530>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Bronze",
-    "stats": {
-      "AS": "11",
-      "EU": "",
-      "MO": "6",
-      "LT": "33"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "Grenadiers de Amiens \"Leipzig\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "InvisibleScott",
-    "discordId": "<@803298065397186561>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Silver",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "18"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -443,16 +395,64 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "8",
+      "AS": "",
       "EU": "",
-      "MO": "5",
-      "LT": "24"
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "1er Fusiliers \"Les Terribles\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal de Premier",
+    "name": "Lost_survivor1989",
+    "discordId": "<@1542106643725160530>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Bronze",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "Grenadiers de Amiens \"Leipzig\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "InvisibleScott",
+    "discordId": "<@803298065397186561>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Silver",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -467,16 +467,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "31"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -491,16 +491,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -515,16 +515,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Silver",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "25"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -539,16 +539,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -563,16 +563,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "11"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -587,16 +587,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "9"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -611,16 +611,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "15"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -635,16 +635,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "3"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -659,16 +659,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "7"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -683,16 +683,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Active",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "10",
+      "AS": "",
       "EU": "",
-      "MO": "9",
-      "LT": "19"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -707,16 +707,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Semi-Active",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "15",
+      "AS": "",
       "EU": "",
-      "MO": "5",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -731,16 +731,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "11"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -755,16 +755,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "13"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -779,16 +779,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "13"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -803,16 +803,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -827,16 +827,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "14"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -851,40 +851,40 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
     "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
+    "company": "",
     "points": "",
     "position": "Recruteur",
-    "rank": "Caporal Fourrier",
+    "rank": "",
     "name": "SergeantHumble",
     "discordId": "<@1449417777298411521>",
     "kills": "",
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "10"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -899,16 +899,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "9"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -923,16 +923,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "2",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "11"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -947,16 +947,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "11"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -971,16 +971,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -995,16 +995,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "3"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1019,16 +1019,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Gold",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "9"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1043,16 +1043,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "9"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1067,16 +1067,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1091,16 +1091,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1115,16 +1115,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "4"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1139,16 +1139,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1163,16 +1163,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "7"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1187,16 +1187,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "6"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1211,16 +1211,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1235,16 +1235,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1259,16 +1259,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "Bronze",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1283,16 +1283,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "6"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1307,16 +1307,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1331,16 +1331,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "3"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1355,16 +1355,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "5"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1379,16 +1379,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "4"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1403,16 +1403,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "4"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1427,16 +1427,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "4"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1451,16 +1451,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "3"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1475,16 +1475,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "3"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1499,256 +1499,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "",
-    "name": "Thaiand9197",
-    "discordId": "#N/A",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "3"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "Depot de Montbéliard",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal",
-    "name": "ayyo13240",
-    "discordId": "<@1335109694762516550>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "3"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "",
-    "name": "CrustyDusty_Cruz",
-    "discordId": "<@1207592754108964905>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "3"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "cj71980",
-    "discordId": "<@1437780060596736071>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "TRUE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "3"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "Jikil2002",
-    "discordId": "<@1203973871125143594>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "2"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "Mercs",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Honorary Sergent",
-    "name": "VannBoyo",
-    "discordId": "<@651782235157954582>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Voltigeurs \"La Martinique\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Adjudant Sous-Officier",
-    "name": "ArcoBoyo",
-    "discordId": "<@1068740271786963055>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "2"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "2eme Voltigeurs \"Arcole\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "doctor_RUSSIAMAN312",
-    "discordId": "<@1324927571699171498>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "0"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "3eme Voltigeurs \"La Martinique\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal Fourrier",
-    "name": "joufuljohs",
-    "discordId": "<@759219390154932274>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Inactive",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "0",
-      "EU": "",
-      "MO": "0",
-      "LT": "2"
-    }
-  },
-  {
-    "battalion": "recruitment",
-    "company": "1er Fusiliers \"Les Terribles\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Caporal",
-    "name": "KDGaming13",
-    "discordId": "<@1239901268537774131>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "Semi-Active",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "",
-    "stats": {
-      "AS": "3",
-      "EU": "",
-      "MO": "2",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1763,16 +1523,256 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "3",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "",
+    "name": "Thaiand9197",
+    "discordId": "#N/A",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "Depot de Montbéliard",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal",
+    "name": "ayyo13240",
+    "discordId": "<@1335109694762516550>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "",
+    "name": "CrustyDusty_Cruz",
+    "discordId": "<@1207592754108964905>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "cj71980",
+    "discordId": "<@1437780060596736071>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "TRUE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "2eme Voltigeurs \"Arcole\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "Jikil2002",
+    "discordId": "<@1203973871125143594>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "Mercs",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Honorary Sergent",
+    "name": "VannBoyo",
+    "discordId": "<@651782235157954582>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Voltigeurs \"La Martinique\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Adjudant Sous-Officier",
+    "name": "ArcoBoyo",
+    "discordId": "<@1068740271786963055>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "2eme Voltigeurs \"Arcole\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "doctor_RUSSIAMAN312",
+    "discordId": "<@1324927571699171498>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Voltigeurs \"La Martinique\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal Fourrier",
+    "name": "joufuljohs",
+    "discordId": "<@759219390154932274>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "1er Fusiliers \"Les Terribles\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Caporal",
+    "name": "KDGaming13",
+    "discordId": "<@1239901268537774131>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1787,16 +1787,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1811,16 +1811,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1835,16 +1835,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1859,16 +1859,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1883,16 +1883,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1907,16 +1907,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1931,16 +1931,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1955,16 +1955,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -1979,16 +1979,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2003,16 +2003,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2027,16 +2027,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2051,16 +2051,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2075,16 +2075,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2099,16 +2099,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2123,16 +2123,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2147,16 +2147,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2171,16 +2171,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2195,16 +2195,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "2"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2219,16 +2219,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2243,16 +2243,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2267,16 +2267,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2291,16 +2291,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2315,16 +2315,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2339,16 +2339,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2363,16 +2363,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2387,16 +2387,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2411,16 +2411,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2435,16 +2435,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2459,16 +2459,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2483,16 +2483,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2507,16 +2507,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2531,16 +2531,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2555,16 +2555,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2579,16 +2579,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2603,16 +2603,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2627,16 +2627,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2651,16 +2651,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2675,16 +2675,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2699,16 +2699,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2723,16 +2723,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2747,16 +2747,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2771,16 +2771,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2795,16 +2795,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2819,16 +2819,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2843,16 +2843,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2867,16 +2867,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "TRUE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2891,16 +2891,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2915,16 +2915,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2939,16 +2939,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2963,16 +2963,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -2987,16 +2987,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "0"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3011,16 +3011,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3035,16 +3035,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3059,16 +3059,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3083,16 +3083,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3107,16 +3107,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3131,16 +3131,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "0",
+      "AS": "",
       "EU": "",
-      "MO": "0",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3155,16 +3155,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   },
   {
@@ -3179,16 +3179,16 @@
     "kpe": "",
     "kdr": "",
     "activity": "",
-    "activityPct": "Inactive",
+    "activityPct": "None",
     "loa": "FALSE",
     "grade": "",
     "attendance": {},
     "medal": "",
     "stats": {
-      "AS": "1",
+      "AS": "",
       "EU": "",
-      "MO": "1",
-      "LT": "1"
+      "MO": "",
+      "LT": ""
     }
   }
 ]
