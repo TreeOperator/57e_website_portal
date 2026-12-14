@@ -4528,8 +4528,8 @@
     "reason": "Grand Review 04/052025"
   },
   {
-    "username": "Draytruck",
-    "profileLink": "https://www.roblox.com/users/1986185926/profile",
+    "username": "",
+    "profileLink": "https://www.roblox.com/users//profile",
     "medal": "Médaille Campagne d'Italie",
     "class": "de Bronze",
     "reason": ""
@@ -9862,8 +9862,8 @@
     "reason": "AS/OC Grand Review 28/2/26"
   },
   {
-    "username": "Draytruck",
-    "profileLink": "https://www.roblox.com/users/1986185926/profile",
+    "username": "",
+    "profileLink": "https://www.roblox.com/users//profile",
     "medal": "Pendantif Benevole",
     "class": "de Bronze",
     "reason": ""
@@ -11660,13 +11660,6 @@
     "medal": "Médaille du Mérite en Recrutement",
     "class": "de Bronze",
     "reason": "Garde ASOC Inspection June, 06/21/2026"
-  },
-  {
-    "username": "Draytruck",
-    "profileLink": "https://www.roblox.com/users/1986185926/profile",
-    "medal": "Médaille du Mérite Militaire",
-    "class": "d'Argent",
-    "reason": ""
   },
   {
     "username": "BastienDeBeauharnais",
@@ -14223,7 +14216,7 @@
     "username": "ChiefBerdan",
     "profileLink": "https://www.roblox.com/users/1639174170/profile",
     "medal": "Médaille du Mérite Militaire",
-    "class": "de Bronze",
+    "class": "d'Argent",
     "reason": "Cinquieme Inspection 11/10/2026",
     "awardedDate": "11/Oct/2026"
   },
@@ -15073,6 +15066,27 @@
     "class": "de Bronze",
     "reason": "Deuxieme Ceremony 06/12/2026",
     "awardedDate": "6/Dec/2026"
+  },
+  {
+    "username": "",
+    "profileLink": "https://www.roblox.com/users/1307758881/profile",
+    "medal": "Médaille du Mérite Sociaux",
+    "class": "d'Argent",
+    "reason": ""
+  },
+  {
+    "username": "FillinTheBlock",
+    "profileLink": "https://www.roblox.com/users/5314082614/profile",
+    "medal": "Médaille du Mérite Initiaf",
+    "class": "de Bronze",
+    "reason": ""
+  },
+  {
+    "username": "Solnicus",
+    "profileLink": "https://www.roblox.com/users/1802535909/profile",
+    "medal": "Médaille du Mérite Sociaux",
+    "class": "d'Argent",
+    "reason": "Cinquieme Inspection 13/12/26"
   },
   {
     "username": "Chrothium",
@@ -28723,6 +28737,14 @@
     "awardedDate": "6/Dec/2026"
   },
   {
+    "username": "felixalty9",
+    "profileLink": "https://www.roblox.com/users/11696110457/profile",
+    "medal": "Médaille du Croix de Bataille",
+    "class": "de Bronze",
+    "reason": "Deuxieme Ceremony 06/12/2026",
+    "awardedDate": "6/Dec/2026"
+  },
+  {
     "username": "MASTEROVR54",
     "profileLink": "https://www.roblox.com/users/1867294270/profile",
     "medal": "Médaille du Croix de Bataille",
@@ -28769,5 +28791,29 @@
     "class": "de Bronze",
     "reason": "Deuxieme Ceremony 06/12/2026",
     "awardedDate": "6/Dec/2026"
+  },
+  {
+    "username": "ADWANZZ1",
+    "profileLink": "https://www.roblox.com/users/4755571326/profile",
+    "medal": "Médaille du Croix de Bataille",
+    "class": "de Bronze",
+    "reason": "Cinquieme Inspection 13/12/26",
+    "awardedDate": ""
+  },
+  {
+    "username": "Solnicus",
+    "profileLink": "https://www.roblox.com/users/1802535909/profile",
+    "medal": "Médaille du Croix de Bataille",
+    "class": "de Bronze",
+    "reason": "Cinquieme Inspection 13/12/26",
+    "awardedDate": ""
+  },
+  {
+    "username": "vladclv",
+    "profileLink": "https://www.roblox.com/users/3019395663/profile",
+    "medal": "Médaille du Mérite Initiaf",
+    "class": "de Bronze",
+    "reason": "Cinquieme Inspection 13/12/26",
+    "awardedDate": ""
   }
 ]
