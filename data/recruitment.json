@@ -337,30 +337,6 @@
   },
   {
     "battalion": "recruitment",
-    "company": "3eme Fusiliers \"Rivoli\"",
-    "points": "",
-    "position": "Recruteur",
-    "rank": "Adjudant Sous-Officier",
-    "name": "Puppywad2",
-    "discordId": "<@989054717629976658>",
-    "kills": "",
-    "kpe": "",
-    "kdr": "",
-    "activity": "",
-    "activityPct": "None",
-    "loa": "FALSE",
-    "grade": "",
-    "attendance": {},
-    "medal": "Silver",
-    "stats": {
-      "AS": "",
-      "EU": "",
-      "MO": "",
-      "LT": ""
-    }
-  },
-  {
-    "battalion": "recruitment",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "points": "",
     "position": "Recruteur",
@@ -376,6 +352,30 @@
     "grade": "",
     "attendance": {},
     "medal": "",
+    "stats": {
+      "AS": "",
+      "EU": "",
+      "MO": "",
+      "LT": ""
+    }
+  },
+  {
+    "battalion": "recruitment",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "points": "",
+    "position": "Recruteur",
+    "rank": "Adjudant Sous-Officier",
+    "name": "Puppywad2",
+    "discordId": "<@989054717629976658>",
+    "kills": "",
+    "kpe": "",
+    "kdr": "",
+    "activity": "",
+    "activityPct": "None",
+    "loa": "FALSE",
+    "grade": "",
+    "attendance": {},
+    "medal": "Silver",
     "stats": {
       "AS": "",
       "EU": "",
