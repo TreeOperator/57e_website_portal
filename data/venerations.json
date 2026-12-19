@@ -552,6 +552,14 @@
     "date": "8/17/2026"
   },
   {
+    "username": "Vetturaz",
+    "profileLink": "https://www.roblox.com/users/81146860/profile",
+    "type": "veneration",
+    "label": "Rank 6",
+    "status": "Expired",
+    "date": "5/15/2021"
+  },
+  {
     "username": "S_Cormac",
     "profileLink": "https://www.roblox.com/users/9747812199/profile",
     "type": "veneration",
@@ -718,6 +726,14 @@
     "label": "Rank 12",
     "status": "Expired",
     "date": "3/10/2026"
+  },
+  {
+    "username": "Vetturaz",
+    "profileLink": "https://www.roblox.com/users/81146860/profile",
+    "type": "veneration",
+    "label": "Rank 12",
+    "status": "Active",
+    "date": "6/9/2023"
   },
   {
     "username": "therenogamehere2356",
@@ -2379,9 +2395,9 @@
     "username": "Linkenbra",
     "profileLink": "https://www.roblox.com/users/1884019696/profile",
     "type": "veneration",
-    "label": "Rank 10",
-    "status": "Expired",
-    "date": "3/14/2026"
+    "label": "Rank 11",
+    "status": "Active",
+    "date": "12/19/2026"
   },
   {
     "username": "Nojorising",
@@ -2427,9 +2443,9 @@
     "username": "Danthecorn4325",
     "profileLink": "https://www.roblox.com/users/3190302721/profile",
     "type": "veneration",
-    "label": "Rank 1",
-    "status": "Expired",
-    "date": "12/14/2025"
+    "label": "Rank 2",
+    "status": "Active",
+    "date": "12/19/2026"
   },
   {
     "username": "GlasShardsAreYummy",
@@ -3115,9 +3131,9 @@
     "username": "Abu3e_0",
     "profileLink": "https://www.roblox.com/users/2643369615/profile",
     "type": "veneration",
-    "label": "Rank 1",
-    "status": "Expired",
-    "date": "5/27/2026"
+    "label": "Rank 3",
+    "status": "Active",
+    "date": "12/19/2026"
   },
   {
     "username": "RaysInvictus",
@@ -3179,9 +3195,9 @@
     "username": "Pablolito_9",
     "profileLink": "https://www.roblox.com/users/7706410969/profile",
     "type": "veneration",
-    "label": "Rank 2",
+    "label": "Rank 3",
     "status": "Active",
-    "date": "9/12/2026"
+    "date": "12/19/2026"
   },
   {
     "username": "Belgian_Kaiser12",
@@ -3499,9 +3515,9 @@
     "username": "therealjasonidk",
     "profileLink": "https://www.roblox.com/users/655806944/profile",
     "type": "veneration",
-    "label": "Rank 1",
+    "label": "Rank 2",
     "status": "Active",
-    "date": "8/27/2026"
+    "date": "12/19/2026"
   },
   {
     "username": "doku251",
@@ -3918,5 +3934,13 @@
     "label": "Rank 1",
     "status": "Active",
     "date": "12/7/2026"
+  },
+  {
+    "username": "Timurka8383",
+    "profileLink": "https://www.roblox.com/users/1048493646/profile",
+    "type": "veneration",
+    "label": "Rank 1",
+    "status": "Active",
+    "date": "12/19/2026"
   }
 ]
