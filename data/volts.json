@@ -4,7 +4,7 @@
     "company": "1ER VOLTIGEURS \"AUSTERLITZ\"",
     "points": "95",
     "position": "CO de Compagnie",
-    "rank": "Adjudant",
+    "rank": "Adjudant Sous-Officier",
     "name": "DmannKosmos",
     "discordId": "<@304044182937403393>",
     "kills": "22",
@@ -164,7 +164,7 @@
     "company": "1ER VOLTIGEURS \"AUSTERLITZ\"",
     "points": "54",
     "position": "CO de Bataillon",
-    "rank": "Lieutenant",
+    "rank": "Capitaine",
     "name": "FadeddGalaxies",
     "discordId": "<@723381586128535593>",
     "kills": "164",
@@ -492,7 +492,7 @@
     "kdr": "0.93",
     "activity": "3",
     "activityPct": "60%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "C-",
     "attendance": {
       "12/14": "",
@@ -748,7 +748,7 @@
     "kdr": "1.42",
     "activity": "1",
     "activityPct": "20%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "S",
     "attendance": {
       "12/14": "",
@@ -972,7 +972,7 @@
     "kdr": "1.15",
     "activity": "2",
     "activityPct": "40%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "C+",
     "attendance": {
       "12/14": "",
@@ -1292,7 +1292,7 @@
     "kdr": "1.39",
     "activity": "3",
     "activityPct": "60%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "A+",
     "attendance": {
       "12/14": "",

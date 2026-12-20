@@ -26,7 +26,7 @@
     "notes": ""
   },
   {
-    "rank": "C2. Lieutenant",
+    "rank": "C3. Capitaine",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "position": "XO de Compagnie",
     "name": "dwellAltair",
@@ -91,7 +91,7 @@
     "notes": ""
   },
   {
-    "rank": "B2. Sergent Major",
+    "rank": "B3. Adjudant",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "position": "Etat Major",
     "name": "johnnybarrett",
@@ -117,7 +117,7 @@
     "notes": ""
   },
   {
-    "rank": "B2. Sergent Major",
+    "rank": "B3. Adjudant",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "position": "Etat Major",
     "name": "auellqd",
@@ -281,8 +281,8 @@
     "robloxLink": "https://www.roblox.com/users/536159164/profile",
     "points": "293",
     "missing": "FALSE",
-    "returningUsername": "Pogiboy_kael",
-    "returningDiscId": "<@1548234863637831721>",
+    "returningUsername": "",
+    "returningDiscId": "",
     "notes": ""
   },
   {
@@ -494,7 +494,7 @@
     "notes": ""
   },
   {
-    "rank": "C2. Lieutenant",
+    "rank": "C3. Capitaine",
     "company": "1er Voltigeurs \"Austerlitz\"",
     "position": "CO de Bataillon",
     "name": "FadeddGalaxies",
@@ -520,7 +520,7 @@
     "notes": ""
   },
   {
-    "rank": "B3. Adjudant",
+    "rank": "B4. Adjudant Sous-Officier",
     "company": "1er Voltigeurs \"Austerlitz\"",
     "position": "CO de Compagnie",
     "name": "DmannKosmos",
@@ -1066,7 +1066,7 @@
     "notes": ""
   },
   {
-    "rank": "A3. Caporal",
+    "rank": "A1. Soldat",
     "company": "Grenadiers de Amiens \"Leipzig\"",
     "position": "Trial Ranker",
     "name": "Your_InternetBoy",
@@ -1249,13 +1249,13 @@
   },
   {
     "rank": "A5. Caporal Fourrier",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "not found",
     "position": "Tambour",
     "name": "sharkco013",
     "discordId": "<@1495619723868766410>",
     "robloxLink": "https://www.roblox.com/users/4986292686/profile",
     "points": "39",
-    "missing": "FALSE",
+    "missing": "TRUE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -1340,13 +1340,13 @@
   },
   {
     "rank": "A5. Caporal Fourrier",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "not found",
     "position": "Full Ranker",
     "name": "FeelgoodKoshimizu",
     "discordId": "<@1087337584851689549>",
     "robloxLink": "https://www.roblox.com/users/8309575308/profile",
     "points": "135",
-    "missing": "FALSE",
+    "missing": "TRUE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -1626,13 +1626,13 @@
   },
   {
     "rank": "A3. Caporal",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "not found",
     "position": "Full Ranker",
     "name": "MinionJuurrdan",
     "discordId": "<@1135547787262566462>",
     "robloxLink": "https://www.roblox.com/users/308599063/profile",
     "points": "8",
-    "missing": "FALSE",
+    "missing": "TRUE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -1716,7 +1716,7 @@
     "notes": ""
   },
   {
-    "rank": "C2. Lieutenant",
+    "rank": "C3. Capitaine",
     "company": "3eme Voltigeurs \"La Martinique\"",
     "position": "CO de Bataillon",
     "name": "ash4561g",
@@ -2093,7 +2093,7 @@
     "notes": ""
   },
   {
-    "rank": "C3. Capitaine",
+    "rank": "C4. Chef de Bataillon",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "CO de Compagnie",
     "name": "cuhrabs",
@@ -13482,13 +13482,13 @@
   },
   {
     "rank": "A4. Caporal de Premier",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "not found",
     "position": "Full Ranker",
     "name": "GhostKillerAtSide",
     "discordId": "<@1520770493320400948>",
     "robloxLink": "https://www.roblox.com/users/11207389568/profile",
     "points": "11",
-    "missing": "FALSE",
+    "missing": "TRUE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -13521,13 +13521,13 @@
   },
   {
     "rank": "A3. Caporal",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "not found",
     "position": "Merc",
     "name": "undertale0228",
     "discordId": "<@1144372625980784792>",
     "robloxLink": "https://www.roblox.com/users/297741419/profile",
     "points": "5",
-    "missing": "FALSE",
+    "missing": "TRUE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -15744,13 +15744,13 @@
   },
   {
     "rank": "A1. Soldat",
-    "company": "not found",
+    "company": "Depot de Montbéliard",
     "position": "Missing",
     "name": "TT_kevinlox",
     "discordId": "<@1018296613254463518>",
     "robloxLink": "https://www.roblox.com/users/2220507754/profile",
     "points": "4",
-    "missing": "TRUE",
+    "missing": "FALSE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -25558,9 +25558,9 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
-    "position": "Trial Ranker",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Full Ranker",
     "name": "BoxTruck9999",
     "discordId": "<@1444079190461779979>",
     "robloxLink": "https://www.roblox.com/users/5800736735/profile",
@@ -25988,13 +25988,13 @@
   },
   {
     "rank": "A2. Soldat de Premier",
-    "company": "not found",
+    "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "Pogiboy_kael",
     "discordId": "<@1548234863637831721>",
     "robloxLink": "https://www.roblox.com/users/2976463273/profile",
     "points": "6",
-    "missing": "TRUE",
+    "missing": "FALSE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -26560,13 +26560,13 @@
   },
   {
     "rank": "A1. Soldat",
-    "company": "1er Fusiliers \"Les Terribles\"",
+    "company": "not found",
     "position": "Full Ranker",
     "name": "S31likegi",
     "discordId": "<@1525722448534704182>",
     "robloxLink": "https://www.roblox.com/users/10902459074/profile",
     "points": "0",
-    "missing": "FALSE",
+    "missing": "TRUE",
     "returningUsername": "",
     "returningDiscId": "",
     "notes": ""
@@ -26598,9 +26598,9 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
-    "position": "Trial Ranker",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Full Ranker",
     "name": "ufhieux",
     "discordId": "<@1323580400039235597>",
     "robloxLink": "https://www.roblox.com/users/2690614995/profile",
@@ -26650,9 +26650,9 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
+    "rank": "A1. Soldat",
     "company": "Mercs",
-    "position": "Trial Ranker",
+    "position": "Full Ranker",
     "name": "SomeoneAteMySoup_2",
     "discordId": "<@1486356865570045962>",
     "robloxLink": "https://www.roblox.com/users/7207774730/profile",
@@ -26676,9 +26676,9 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
-    "position": "Trial Ranker",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Full Ranker",
     "name": "Cav1iar",
     "discordId": "<@956482068429275177>",
     "robloxLink": "https://www.roblox.com/users/1838833639/profile",
@@ -26716,8 +26716,8 @@
   },
   {
     "rank": "A3. Caporal",
-    "company": "Depot de Montbéliard",
-    "position": "Trial Ranker",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Full Ranker",
     "name": "mkino90",
     "discordId": "<@1578213517780066428>",
     "robloxLink": "https://www.roblox.com/users/2596152827/profile",
@@ -26728,9 +26728,9 @@
     "notes": ""
   },
   {
-    "rank": "A0. Conscrit",
-    "company": "Depot de Montbéliard",
-    "position": "Trial Ranker",
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Full Ranker",
     "name": "warlord_097",
     "discordId": "<@1067608515088220180>",
     "robloxLink": "https://www.roblox.com/users/5715171157/profile",
@@ -26812,6 +26812,84 @@
     "name": "D4n4mon",
     "discordId": "<@1392088111755821147>",
     "robloxLink": "https://www.roblox.com/users/9610107963/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A1. Soldat",
+    "company": "3eme Fusiliers \"Rivoli\"",
+    "position": "Trial Ranker",
+    "name": "Welka5291",
+    "discordId": "<@1482290975228432466>",
+    "robloxLink": "https://www.roblox.com/users/11019777622/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "cin5petrus2042",
+    "discordId": "<@1244745656753721427>",
+    "robloxLink": "https://www.roblox.com/users/7233678385/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "Eipro_0",
+    "discordId": "<@783330749025484840>",
+    "robloxLink": "https://www.roblox.com/users/2014504320/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Mercs",
+    "position": "Merc",
+    "name": "ClxudySxnsxt",
+    "discordId": "<@870840333980807209>",
+    "robloxLink": "https://www.roblox.com/users/1625099484/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Mercs",
+    "position": "Merc",
+    "name": "BadassClawn",
+    "discordId": "<@947998812394360914>",
+    "robloxLink": "https://www.roblox.com/users/4462093676/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Mercs",
+    "position": "Merc",
+    "name": "fazrulnizam",
+    "discordId": "<@1184071356300656641>",
+    "robloxLink": "https://www.roblox.com/users/734314253/profile",
     "points": "0",
     "missing": "FALSE",
     "returningUsername": "",
