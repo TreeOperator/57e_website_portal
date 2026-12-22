@@ -460,7 +460,7 @@
     "kdr": "1.37",
     "activity": "2",
     "activityPct": "40%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "B+",
     "attendance": {
       "12/14": "",
@@ -812,7 +812,7 @@
     "kdr": "0.89",
     "activity": "2",
     "activityPct": "40%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "C+",
     "attendance": {
       "12/14": "",
@@ -1356,7 +1356,7 @@
     "kdr": "0.00",
     "activity": "0",
     "activityPct": "0%",
-    "loa": "TRUE",
+    "loa": "FALSE",
     "grade": "N/A",
     "attendance": {
       "12/14": "",
