@@ -217,13 +217,7 @@
   },
   {
     "group": "Quartier Général des 2eme Fusiliers",
-    "position": "Etat Major",
-    "rank": "Adjudant Sous-Officier",
-    "name": "ArcoBoyo"
-  },
-  {
-    "group": "Quartier Général des 2eme Fusiliers",
-    "position": "Etat Major",
+    "position": "Exécutif",
     "rank": "Sergent Major",
     "name": "ChanHei0402"
   },
@@ -272,8 +266,14 @@
   {
     "group": "Quartier Général du Administration",
     "position": "Commandant",
-    "rank": "Sous-Lieutenant",
-    "name": "S_Cormac"
+    "rank": "Sergent",
+    "name": "KSK207777"
+  },
+  {
+    "group": "Quartier Général du Administration",
+    "position": "Exécutif",
+    "rank": "Sergent Major",
+    "name": "2Sajeedur"
   },
   {
     "group": "Quartier Général du Administration",
@@ -284,8 +284,8 @@
   {
     "group": "Quartier Général du Administration",
     "position": "Etat Major",
-    "rank": "Sergent",
-    "name": "KSK207777"
+    "rank": "Sous-Lieutenant",
+    "name": "S_Cormac"
   },
   {
     "group": "Quartier Général du Administration",

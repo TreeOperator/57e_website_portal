@@ -1380,7 +1380,7 @@
     "profileLink": "https://www.roblox.com/users/2625085352/profile",
     "type": "veneration",
     "label": "Rank 12",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/27/2026"
   },
   {
@@ -2284,7 +2284,7 @@
     "profileLink": "https://www.roblox.com/users/7537731152/profile",
     "type": "veneration",
     "label": "Rank 2",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/27/2026"
   },
   {
@@ -3292,7 +3292,7 @@
     "profileLink": "https://www.roblox.com/users/3579936370/profile",
     "type": "veneration",
     "label": "Rank 2",
-    "status": "Active",
+    "status": "Expired",
     "date": "6/27/2026"
   },
   {
@@ -3662,6 +3662,14 @@
     "label": "Rank 1",
     "status": "Active",
     "date": "10/2/2026"
+  },
+  {
+    "username": "Chickencrisp_fan92",
+    "profileLink": "https://www.roblox.com/users/4185411616/profile",
+    "type": "veneration",
+    "label": "Rank 1",
+    "status": "Active",
+    "date": "10/3/2026"
   },
   {
     "username": "XxSBnewplayerxX",
