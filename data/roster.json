@@ -2665,7 +2665,7 @@
     "notes": ""
   },
   {
-    "rank": "A2. Soldat de Premier",
+    "rank": "A3. Caporal",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Full Ranker",
     "name": "amir123456i",
@@ -2743,7 +2743,7 @@
     "notes": ""
   },
   {
-    "rank": "A2. Soldat de Premier",
+    "rank": "A3. Caporal",
     "company": "3eme Fusiliers \"Rivoli\"",
     "position": "Trial Ranker",
     "name": "Amir123465i",
@@ -8347,7 +8347,7 @@
   },
   {
     "rank": "A0. Conscrit",
-    "company": "Mercs",
+    "company": "Depot de Montbéliard",
     "position": "Merc",
     "name": "myaccgonezen",
     "discordId": "<@1461290735172194324>",
@@ -27241,6 +27241,19 @@
     "name": "Insidusness",
     "discordId": "<@1344458840023760929>",
     "robloxLink": "https://www.roblox.com/users/8042408243/profile",
+    "points": "0",
+    "missing": "FALSE",
+    "returningUsername": "",
+    "returningDiscId": "",
+    "notes": ""
+  },
+  {
+    "rank": "A0. Conscrit",
+    "company": "Depot de Montbéliard",
+    "position": "Trial Ranker",
+    "name": "IcyH34rts",
+    "discordId": "<@1572722425353998467>",
+    "robloxLink": "https://www.roblox.com/users/12277508731/profile",
     "points": "0",
     "missing": "FALSE",
     "returningUsername": "",
