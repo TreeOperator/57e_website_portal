@@ -1069,7 +1069,7 @@
     "activity": "2",
     "activityPct": "40%",
     "loa": "FALSE",
-    "grade": "A-",
+    "grade": "B+",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1133,7 +1133,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "C",
+    "grade": "D+",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1165,7 +1165,7 @@
     "activity": "4",
     "activityPct": "80%",
     "loa": "FALSE",
-    "grade": "B+",
+    "grade": "B",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1197,7 +1197,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "A",
+    "grade": "A-",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1261,7 +1261,7 @@
     "activity": "1",
     "activityPct": "20%",
     "loa": "FALSE",
-    "grade": "C",
+    "grade": "D+",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1293,7 +1293,7 @@
     "activity": "4",
     "activityPct": "80%",
     "loa": "TRUE",
-    "grade": "B+",
+    "grade": "B",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1325,7 +1325,7 @@
     "activity": "2",
     "activityPct": "40%",
     "loa": "TRUE",
-    "grade": "A",
+    "grade": "A-",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1357,7 +1357,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "B+",
+    "grade": "B-",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1389,7 +1389,7 @@
     "activity": "3",
     "activityPct": "60%",
     "loa": "FALSE",
-    "grade": "A-",
+    "grade": "B+",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1421,7 +1421,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "TRUE",
-    "grade": "D+",
+    "grade": "D",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1485,7 +1485,7 @@
     "activity": "3",
     "activityPct": "60%",
     "loa": "FALSE",
-    "grade": "B+",
+    "grade": "B",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1517,7 +1517,7 @@
     "activity": "1",
     "activityPct": "20%",
     "loa": "TRUE",
-    "grade": "C+",
+    "grade": "C-",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1549,7 +1549,7 @@
     "activity": "4",
     "activityPct": "80%",
     "loa": "FALSE",
-    "grade": "B",
+    "grade": "B-",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1581,7 +1581,7 @@
     "activity": "4",
     "activityPct": "80%",
     "loa": "FALSE",
-    "grade": "A-",
+    "grade": "B+",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1613,7 +1613,7 @@
     "activity": "2",
     "activityPct": "40%",
     "loa": "FALSE",
-    "grade": "A-",
+    "grade": "B+",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1645,7 +1645,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "A-",
+    "grade": "B+",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1741,7 +1741,7 @@
     "activity": "4",
     "activityPct": "80%",
     "loa": "FALSE",
-    "grade": "A+",
+    "grade": "A",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1869,7 +1869,7 @@
     "activity": "2",
     "activityPct": "40%",
     "loa": "FALSE",
-    "grade": "B+",
+    "grade": "B",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -1901,7 +1901,7 @@
     "activity": "3",
     "activityPct": "60%",
     "loa": "FALSE",
-    "grade": "C+",
+    "grade": "C-",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1933,7 +1933,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "B",
+    "grade": "C+",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -1965,7 +1965,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "C+",
+    "grade": "C",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -2061,7 +2061,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "A-",
+    "grade": "B+",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -2093,7 +2093,7 @@
     "activity": "3",
     "activityPct": "60%",
     "loa": "TRUE",
-    "grade": "B",
+    "grade": "C+",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -2157,7 +2157,7 @@
     "activity": "4",
     "activityPct": "80%",
     "loa": "FALSE",
-    "grade": "C+",
+    "grade": "C",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -2189,7 +2189,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "A",
+    "grade": "A-",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -2221,7 +2221,7 @@
     "activity": "5",
     "activityPct": "100%",
     "loa": "FALSE",
-    "grade": "B",
+    "grade": "B-",
     "attendance": {
       "12/14": "",
       "12/15": "TRUE",
@@ -2253,7 +2253,7 @@
     "activity": "3",
     "activityPct": "60%",
     "loa": "FALSE",
-    "grade": "B",
+    "grade": "B-",
     "attendance": {
       "12/14": "",
       "12/15": "FALSE",
@@ -2708,38 +2708,6 @@
       "12/16": "TRUE",
       "12/17": "TRUE",
       "12/18": "TRUE",
-      "12/19": "TRUE",
-      "12/20": "FALSE",
-      "12/21": "",
-      "12/22": "FALSE",
-      "12/23": "FALSE",
-      "12/24": "FALSE",
-      "12/25": "FALSE",
-      "12/26": "FALSE",
-      "12/27": "FALSE"
-    }
-  },
-  {
-    "battalion": "fusiliers",
-    "company": "3EME FUSILIERS \"RIVOLI\"",
-    "points": "29",
-    "position": "Full Ranker",
-    "rank": "Caporal Fourrier",
-    "name": "Secret_Agent890555",
-    "discordId": "<@1280200896566923274>",
-    "kills": "204",
-    "kpe": "51.0",
-    "kdr": "1.36",
-    "activity": "4",
-    "activityPct": "80%",
-    "loa": "FALSE",
-    "grade": "B",
-    "attendance": {
-      "12/14": "",
-      "12/15": "TRUE",
-      "12/16": "TRUE",
-      "12/17": "TRUE",
-      "12/18": "FALSE",
       "12/19": "TRUE",
       "12/20": "FALSE",
       "12/21": "",
